@@ -1,0 +1,1642 @@
+/* Estas medidas corresponden a la composición adaptada a móviles. */
+@media (max-width: 700px) {
+  /* Cada identificador mantiene la posición original de una pieza en móvil. */
+  [data-escena="PBdgkcpzVd6ZWyFy"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 571.464;
+    width: 100%;
+  }
+  #LBM263R74ymY8W0H {
+    left: 53.735px !important;
+    top: 384.326px !important;
+    width: 203.765px !important;
+    height: 38.73px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBHRKrHqBWNDvNS8 {
+    left: -35.214px !important;
+    top: -285.067px !important;
+    width: 570.799px !important;
+    height: 1141.6px !important;
+    transform: rotate(90.033deg) !important;
+  }
+  #LBDZRRWX7JqVW9Wg {
+    left: -320.78px !important;
+    top: 0px !important;
+    width: 1016.5px !important;
+    height: 571.464px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBSbsq6SSpQyZk1Y {
+    left: -79.426px !important;
+    top: 133.583px !important;
+    width: 531px !important;
+    line-height: 3.5
+    transform: scale(0.929) translate(0,3.733px) !important;
+  }
+  #LBSPzsXRdLhx6hhK {
+    left: 124.533px !important;
+    top: 317.097px !important;
+    width: 268.617px !important;
+    transform: scale(0.791) translate(0,-1.2px) !important;
+  }
+  #LBr0xTvLp6lYNmW6 {
+    left: 69.618px !important;
+    top: 394.937px !important;
+    width: 217.455px !important;
+    transform: scale(0.791) translate(0,-0.933px) !important;
+  }
+  #LBJhJJzTNZhkGh30 {
+    left: 20.764px !important;
+    top: 192.228px !important;
+    width: 531px !important;
+    transform: scale(0.791) translate(0,-27.828px) !important;
+  }
+  [data-escena="PBTYJdsVcCCQ7NLC"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 800.311;
+    width: 100%;
+  }
+  #LBYSJ3g9mr7cL4ln {
+    left: -524.235px !important;
+    top: 0px !important;
+    width: 1423.47px !important;
+    height: 800.311px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBhjMkVWNRtSnlpY {
+    left: -524.235px !important;
+    top: 0px !important;
+    width: 1423.47px !important;
+    height: 800.311px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBxS2vTt7H6lhTGk {
+    left: 15px !important;
+    top: 60.747px !important;
+    width: 188.47px !important;
+    height: 188.47px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB29fD3KlHhM3VgV {
+    left: 46.941px !important;
+    top: 80.27px !important;
+    width: 313.059px !important;
+    height: 322.264px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBCyxfx2YLXkQtcW {
+    left: 31.234px !important;
+    top: 417.534px !important;
+    width: 395.129px !important;
+    transform: scale(0.791) translate(0,4.383px) !important;
+  }
+  #LB9MLNLDK7mpFpVn {
+    left: 11.744px !important;
+    top: 523.713px !important;
+    width: 444.413px !important;
+    transform: scale(0.791) translate(0,-1.407px) !important;
+  }
+  [data-escena="PB1Dk32gzfkdrj69"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 720.234;
+    width: 100%;
+  }
+  #LBblR6hvw7z449Ks {
+    left: -453.021px !important;
+    top: 0px !important;
+    width: 1284.22px !important;
+    height: 720.234px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBwBLptF7ZD0BYdw {
+    left: 24.747px !important;
+    top: 241.254px !important;
+    width: 213.789px !important;
+    transform: scale(0.791) translate(0,-1.333px) !important;
+  }
+  #LBmNjTNR4014F6vD li {
+    padding: 0;
+  }
+  #LBmNjTNR4014F6vD li::before {
+    content: none;
+  }
+  #LBmNjTNR4014F6vD {
+    left: 24.747px !important;
+    top: 281.038px !important;
+    width: 400px !important;
+    transform: scale(0.791) translate(0,-3.4px) !important;
+  }
+  #LBCWxncCjXBk7Y3n {
+    left: 24.747px !important;
+    top: 396.161px !important;
+    width: 225.932px !important;
+    transform: scale(0.791) translate(0,-1.333px) !important;
+  }
+  #LBBlyzFdNQq2dWNW {
+    left: 24.747px !important;
+    top: 435.945px !important;
+    width: 320.391px !important;
+    transform: scale(0.791) translate(0,-3.4px) !important;
+  }
+  #LBnj7P2fv8XjGhYl {
+    left: 24.747px !important;
+    top: 551.205px !important;
+    width: 266.409px !important;
+    transform: scale(0.791) translate(0,-1.333px) !important;
+  }
+  #LBVTC6lvtQGN8w7P {
+    left: 24.747px !important;
+    top: 590.989px !important;
+    width: 360.11px !important;
+    transform: scale(0.791) translate(0,-3.4px) !important;
+  }
+  #LB37Ddlzk7GY9sV6 {
+    left: 24.747px !important;
+    top: 80.225px !important;
+    width: 436.172px !important;
+    transform: scale(0.791) translate(0,-16.381px) !important;
+  }
+  [data-escena="PBXfkNsRqs7vrcTk"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 210.835;
+    width: 100%;
+  }
+  #LBwY2kbJGVBzm2gV {
+    left: -0.317px !important;
+    top: -0.281px !important;
+    width: 375.317px !important;
+    height: 210.835px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBjDQdnstrmGnFDw {
+    left: 352.722px !important;
+    top: -0.562px !important;
+    width: 60.092px !important;
+    height: 211.396px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBZlwg1sSjl0F6z9 {
+    left: 193.805px !important;
+    top: 73.928px !important;
+    width: 487.883px !important;
+    transform: scale(0.275) translate(0,-2.292px) !important;
+  }
+  #LBF8VKBV0f69Stzx {
+    left: 39.973px !important;
+    top: 46.39px !important;
+    width: 468.142px !important;
+    transform: scale(0.275) translate(0,-1.4px) !important;
+  }
+  #LBJ9Y6shLqTMYlzK {
+    left: 38.486px !important;
+    top: 66.099px !important;
+    width: 471.559px !important;
+    transform: scale(0.275) translate(0,-4px) !important;
+  }
+  #LBFXgvcGTvPQrPKF {
+    left: 40.894px !important;
+    top: 124.773px !important;
+    width: 479.641px !important;
+    transform: scale(0.275) translate(0,-1.4px) !important;
+  }
+  #LBGtvHl6zlVRLXzf {
+    left: 50.052px !important;
+    top: 141.684px !important;
+    width: 341.319px !important;
+    transform: scale(0.275) translate(0,-3.999px) !important;
+  }
+  #LBD6m3SD3QXyVvBv {
+    left: 198.825px !important;
+    top: 124.773px !important;
+    width: 412.436px !important;
+    transform: scale(0.275) translate(0,-1.4px) !important;
+  }
+  #LBGRDWjs6HW5x5qz {
+    left: 200.118px !important;
+    top: 141.684px !important;
+    width: 403.017px !important;
+    transform: scale(0.275) translate(0,-3.8px) !important;
+    text-align: justify !important;
+  }
+  #LBT0mNYHDgfgYSJm {
+    left: 31.027px !important;
+    top: 48.88px !important;
+    width: 3.316px !important;
+    height: 4.134px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBYX8yzXtTcsNS0G {
+    left: 193.453px !important;
+    top: 82.994px !important;
+    width: 133.133px !important;
+    height: 1px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBYX8yzXtTcsNS0G {
+    transform-origin: center;
+  }
+  #LBQ19RCHcFNvdf8n {
+    left: 171.93px !important;
+    top: 48.88px !important;
+    width: 3.316px !important;
+    height: 4.134px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBL4ZbZBbGqvcFpc {
+    left: 175.861px !important;
+    top: 127.873px !important;
+    width: 3.316px !important;
+    height: 3.316px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBZKtw1tkjFhnDHN {
+    left: 34.343px !important;
+    top: 127.672px !important;
+    width: 3.316px !important;
+    height: 3.316px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBdpjVbqkJRR7HRq {
+    left: 200.118px !important;
+    top: 127.672px !important;
+    width: 3.316px !important;
+    height: 3.316px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBZtWFzh7xdGRcLy {
+    left: 307.44px !important;
+    top: 127.873px !important;
+    width: 3.316px !important;
+    height: 3.316px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBDTnJmbd9fpnxJY"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 589.089;
+    width: 100%;
+  }
+  #LBP9vvxs1GBFvyXZ {
+    left: -336.39px !important;
+    top: -0.488px !important;
+    width: 1047.78px !important;
+    height: 589.577px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBwYGGWRgPSbN3kf {
+    left: -336.39px !important;
+    top: 0px !important;
+    width: 1047.78px !important;
+    height: 698.52px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB9Vdbb5y6lZ6gs5 {
+    left: 15.912px !important;
+    top: 453.302px !important;
+    width: 487.883px !important;
+    transform: scale(0.711) translate(0,-2.292px) !important;
+  }
+  #LBtGpmPxVsS21r4z {
+    left: 15px !important;
+    top: 477.593px !important;
+    width: 345px !important;
+    height: 1px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBtGpmPxVsS21r4z {
+    transform-origin: center;
+  }
+  #LBlQTh3Pgpg1BPcL {
+    left: 15px !important;
+    top: 97.743px !important;
+    width: 316.898px !important;
+    transform: scale(0.869) translate(0,-3.4px) !important;
+  }
+  #LBvxv9rLtPgl7SKr {
+    left: 15px !important;
+    top: 173.303px !important;
+    width: 316.898px !important;
+    transform: scale(0.869) translate(0,-3.4px) !important;
+  }
+  #LB1pfPGD89bCWkk5 {
+    left: 15px !important;
+    top: 248.863px !important;
+    width: 316.898px !important;
+    transform: scale(0.869) translate(0,-3.4px) !important;
+  }
+  #LBWr95yTNZVsZvlh {
+    left: 15px !important;
+    top: 135.523px !important;
+    width: 316.898px !important;
+    transform: scale(0.869) translate(0,-3.4px) !important;
+  }
+  #LB32fHQ3xQPgLStQ {
+    left: 15px !important;
+    top: 351.381px !important;
+    width: 316.898px !important;
+    transform: scale(0.869) translate(0,-3.4px) !important;
+  }
+  #LBWcWxSvsXcGs9NB {
+    left: 15px !important;
+    top: 211.083px !important;
+    width: 316.898px !important;
+    transform: scale(0.869) translate(0,-3.4px) !important;
+  }
+  #LBtMGFq5p23stz2B {
+    left: 15px !important;
+    top: 286.643px !important;
+    width: 348.348px !important;
+    transform: scale(0.791) translate(0,-0.872px) !important;
+  }
+  #LBRFmcBrdvt79H1K {
+    left: 15px !important;
+    top: 389.161px !important;
+    width: 348.348px !important;
+    transform: scale(0.791) translate(0,-0.872px) !important;
+  }
+  [data-escena="PB7tzT6SNfNMYmcB"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 522.947;
+    width: 100%;
+  }
+  #LBNWWCwFBChMm0Nv {
+    left: -277.569px !important;
+    top: 0px !important;
+    width: 930.138px !important;
+    height: 522.947px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBp5RXDMFCGCK9Fb {
+    left: 15px !important;
+    top: 397.407px !important;
+    width: 345px !important;
+    height: 38.9px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBNst2r8sRyLchXY {
+    left: 55.969px !important;
+    top: 376.961px !important;
+    width: 531px !important;
+    transform: scale(0.499) translate(-.8533px,-19.784px) !important;
+  }
+  #LBGrst9BBc1j9JHr {
+    left: 122.527px !important;
+    top: 303.733px !important;
+    width: 74.391px !important;
+    height: 56.391px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB4zmPhQjr05M0jt {
+    left: 81.479px !important;
+    top: 396.907px !important;
+    width: 211.087px !important;
+    height: 1px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB4zmPhQjr05M0jt {
+    transform-origin: center;
+  }
+  #LBqnsNgfkGxfY8JF {
+    left: 50.602px !important;
+    top: 411.032px !important;
+    width: 552.533px !important;
+    transform: scale(0.499) translate(-.8533px,-19.784px) !important;
+  }
+  [data-escena="PBNrTvmF5xB0vhPx"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 739.67;
+    width: 100%;
+  }
+  #LB6ZwbPLZjD5MhCN {
+    left: -470.305px !important;
+    top: 0px !important;
+    width: 1315.61px !important;
+    height: 739.67px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBsQd6GjDQtRlSsD"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 573.517;
+    width: 100%;
+  }
+  #LBv8KbpklYp3TNPg {
+    left: -323.207px !important;
+    top: 0px !important;
+    width: 1021.41px !important;
+    height: 573.517px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBZKP4l5xMn6fwM7 {
+    left: 46.073px !important;
+    top: 131.006px !important;
+    width: 282.854px !important;
+    height: 342.959px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBTQS70qjGmFDs2q {
+    left: 46.076px !important;
+    top: 64.622px !important;
+    width: 357.602px !important;
+    transform: scale(0.791) translate(0,-8.156px) !important;
+  }
+  #LBrKVj1Q9JRrcLW1 {
+    left: 138.588px !important;
+    top: 12.338px !important;
+    width: 97.824px !important;
+    height: 2px !important;
+    transform: rotate(-90deg) !important;
+  }
+  #LBrKVj1Q9JRrcLW1 {
+    transform-origin: center;
+  }
+  #LBxvgcqFQRvCTVP3 {
+    left: 131.27px !important;
+    top: 542.695px !important;
+    width: 112.46px !important;
+    height: 5px !important;
+    transform: rotate(-90deg) !important;
+  }
+  #LBxvgcqFQRvCTVP3 {
+    transform-origin: center;
+  }
+  [data-escena="PB4qjLlkvfY0xXBl"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 297.5;
+    width: 100%;
+  }
+  #LB7R8tFLCVr2Bw84 {
+    left: 15px !important;
+    top: 65.373px !important;
+    width: 348.3px !important;
+    height: 234.348px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBKDCpGCwCph8qGc {
+    left: 55.68px !important;
+    top: 43.424px !important;
+    width: 263.731px !important;
+    transform: scale(0.587) translate(0,-16.382px) !important;
+  }
+  #LBgN2H2LFT5VXk6G {
+    left: 69.02px !important;
+    top: 23.609px !important;
+    width: 52.813px !important;
+    height: 2px !important;
+    transform: rotate(-90deg) !important;
+  }
+  #LBgN2H2LFT5VXk6G {
+    transform-origin: center;
+  }
+  #LBw0FtncpLbq6Q1N {
+    left: 55.68px !important;
+    top: 120.136px !important;
+    width: 221.203px !important;
+    height: 107.621px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBs61Ysn9WFjSB4f"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 210.835;
+    width: 100%;
+  }
+  #LBrh0sKdLXxZFR2t {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 210.835px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PB8xsgGDgspqcHNt"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 371.207;
+    width: 100%;
+  }
+  #LBMnRmYT9ghKXQkG {
+    left: 15px !important;
+    top: 179.797px !important;
+    width: 318.307px !important;
+    height: 191.41px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBSJMY4LkzN0NcS5 {
+    left: 76.516px !important;
+    top: 293.169px !important;
+    width: 734.674px !important;
+    transform: scale(0.433) translate(0,-15.453px) !important;
+  }
+  #LBvvnLVcY9zVdS70 {
+    left: 121.585px !important;
+    top: 360.283px !important;
+    width: 48.265px !important;
+    height: 2px !important;
+    transform: rotate(-90deg) !important;
+  }
+  #LBvvnLVcY9zVdS70 {
+    transform-origin: center;
+  }
+  #LBTtSFwXcL0JSWQJ {
+    left: 76.516px !important;
+    top: 213.703px !important;
+    width: 223.342px !important;
+    height: 43.128px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBSrWXTjHKt4Zspv"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1615.36;
+    width: 100%;
+  }
+  #LBWhPlYLt0KxVGXx {
+    left: 151.855px !important;
+    top: 15.013px !important;
+    width: 155.178px !important;
+    height: 274.185px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBjG9DRJBnMmPs87 {
+    left: 43.755px !important;
+    top: 306.296px !important;
+    width: 274.574px !important;
+    height: 262.333px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBhWvXqL0CJGT4Z0 {
+    left: 101.311px !important;
+    top: 651.933px !important;
+    width: 176.591px !important;
+    height: 191.331px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB4W77nS6R4m8Pyb {
+    left: 74.069px !important;
+    top: 858.264px !important;
+    width: 226.862px !important;
+    height: 202.685px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBN779Z1ZlbMVVkJ {
+    left: 80.351px !important;
+    top: 1075.95px !important;
+    width: 214.298px !important;
+    height: 192.247px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBr8CD7Z2fdPZXSh {
+    left: 83.556px !important;
+    top: 1283.2px !important;
+    width: 207.888px !important;
+    height: 163.275px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LByttHW5KQwtNbDF {
+    left: 16.689px !important;
+    top: 1480.22px !important;
+    width: 436.172px !important;
+    transform: scale(0.791) translate(0,13.894px) !important;
+    line-height: 59px !important;
+    text-align: justify !important;
+  }
+  #LB0v5fvcpfLzSDsn {
+    left: 133.134px !important;
+    top: 605.066px !important;
+    width: 60.734px !important;
+    height: 3px !important;
+    transform: rotate(-90deg) !important;
+  }
+  #LB0v5fvcpfLzSDsn {
+    transform-origin: center;
+  }
+  [data-escena="PBqRlzPydjBghgxc"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 562.39;
+    width: 100%;
+  }
+  #LBzcv4VJ0k0Bvcs5 {
+    left: 15px !important;
+    top: 33.393px !important;
+    width: 345px !important;
+    height: 222.551px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBqwN5cHTPxm6Mxk {
+    left: 5.381px !important;
+    top: 417.073px !important;
+    width: 364.238px !important;
+    height: 71.979px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LBqwN5cHTPxm6Mxk > .rotulo-girado {
+    width: 460.494px !important;
+    transform: scale(0.791) translate(0,0px) !important;
+    text-align: justify !important;
+  }
+  [data-escena="PB8ZCMnjHHyHHCGc"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1179.39;
+    width: 100%;
+  }
+  #LBF21Vt41YHNtm12 {
+    left: 15px !important;
+    top: 15px !important;
+    width: 345px !important;
+    height: 541.92px !important;
+    transform: rotate(0deg) !important;
+  }
+  /* Mantengo la proporción del plano al recortarlo dentro del marco móvil. */
+  #LBF21Vt41YHNtm12 img {
+    left: -45.1% !important;
+    width: 189.75% !important;
+  }
+  #LBnxBbWx0nlJskm2 {
+    left: 30px !important;
+    top: 62.001px !important;
+    width: 315px !important;
+    height: 0.809px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBhWrRTMl0y2QXp7 {
+    left: 314.329px !important;
+    top: 77.81px !important;
+    width: 1.373px !important;
+    height: 336.289px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBcnShWYVP97XNQl {
+    left: 15px !important;
+    top: 571.919px !important;
+    width: 345px !important;
+    height: 606.737px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBqdGhS5tsHc89Lx {
+    left: 164.769px !important;
+    top: 41.544px !important;
+    width: 37.636px !important;
+    transform: scale(1.072) translate(0,-0.898px) !important;
+  }
+  #LB5ZGsB65VctDDbt {
+    left: 314.907px !important;
+    top: 239.633px !important;
+    width: 40.346px !important;
+    height: 11.661px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LB5ZGsB65VctDDbt > .rotulo-girado {
+    width: 37.636px !important;
+    transform: scale(1.072) translate(0,-0.561px) !important;
+  }
+  #LB7NrPygt5YyfN3K {
+    left: 55.278px !important;
+    top: 729.209px !important;
+    width: 263.542px !important;
+    height: 361.251px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB17NfB4X8QZYH2s {
+    left: 55.278px !important;
+    top: 675.31px !important;
+    width: 263.548px !important;
+    height: 53.899px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PB7SbfWRdHyrsQln"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 210.835;
+    width: 100%;
+  }
+  #LBl2Jb7C6BCr1CzJ {
+    left: 0px !important;
+    top: 0px !important;
+    width: 199.48px !important;
+    height: 210.933px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB4CHhM24y8HSDPM {
+    left: 186.973px !important;
+    top: 0px !important;
+    width: 188.027px !important;
+    height: 210.933px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBR7ykQHhxMX1Scv"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 541.435;
+    width: 100%;
+  }
+  #LBkQfhwVW2KT9Wp9 {
+    left: -83.217px !important;
+    top: -210.793px !important;
+    width: 541.435px !important;
+    height: 963.021px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LB68nm7bTWynPrFB {
+    left: 15px !important;
+    top: 376.34px !important;
+    width: 857.583px !important;
+    transform: scale(0.397) translate(0,-2.591px) !important;
+  }
+  #LBYCGsJMdP1VGM8l {
+    left: 96.89px !important;
+    top: 404.336px !important;
+    width: 519.263px !important;
+    transform: scale(0.397) translate(0,4.05px) !important;
+  }
+  [data-escena="PBz5cYYrNnxwg1QL"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 881.777;
+    width: 100%;
+  }
+  #LBWhBxMSKd49NFW0 {
+    left: 11.75px !important;
+    top: 724.724px !important;
+    width: 444.413px !important;
+    transform: scale(0.791) translate(0,-1.407px) !important;
+  }
+  #LBLGGGdYCNJPqX0w {
+    left: 11.75px !important;
+    top: 622.467px !important;
+    width: 444.413px !important;
+    transform: scale(0.791) translate(0,-2.687px) !important;
+  }
+  #LBrXzV1sFjdZszK5 {
+    left: 71.209px !important;
+    top: 564.859px !important;
+    width: 82.215px !important;
+    height: 3px !important;
+    transform: rotate(-90deg) !important;
+  }
+  #LBrXzV1sFjdZszK5 {
+    transform-origin: center;
+  }
+  #LB0xhGdYY3N9BS85 {
+    left: 0px !important;
+    top: 0px !important;
+    width: 273.36px !important;
+    height: 485.011px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBKMfrq4xzDF2s60 {
+    left: 0.502px !important;
+    top: 0px !important;
+    width: 272.859px !important;
+    height: 485.011px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBnwdKH9Th7pw1pw {
+    left: 0px !important;
+    top: 0px !important;
+    width: 273.36px !important;
+    height: 485.973px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBZYcGRnw2Hb8LvK {
+    left: 77.18px !important;
+    top: 69.287px !important;
+    width: 119.502px !important;
+    height: 31.883px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB3tqVLKF3nqbZX9 {
+    left: 57.83px !important;
+    top: 361.806px !important;
+    width: 127.507px !important;
+    transform: scale(1.089) translate(0,3.476px) !important;
+  }
+  #LB6DFDDMKDGbBcNH > .grupo-interior {
+    width: 273.36px !important;
+    height: 485.973px !important;
+    transform: scale(1,1) !important;
+  }
+  #LB6DFDDMKDGbBcNH {
+    left: 50.82px !important;
+    top: 60.747px !important;
+    width: 273.36px !important;
+    height: 485.973px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBM91r44rQQhY10D"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 287.018;
+    width: 100%;
+  }
+  #LBSRJXF5ygWt859L {
+    left: 15px !important;
+    top: 0.013px !important;
+    width: 151.547px !important;
+    height: 288.337px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBCzc085M28Nf3Ht {
+    left: 0px !important;
+    top: 0px !important;
+    width: 130.509px !important;
+    height: 232.016px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBDKyyxxZrnq1gG2 {
+    left: 19.575px !important;
+    top: 84.938px !important;
+    width: 91.359px !important;
+    height: 12.44px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB98rftcM448THNS {
+    left: 41.722px !important;
+    top: 87.277px !important;
+    width: 397.8px !important;
+    transform: scale(0.121) translate(0,-5px) !important;
+  }
+  #LBpyYw9c1kRT3FjX {
+    left: 40.039px !important;
+    top: 30.424px !important;
+    width: 336.6px !important;
+    transform: scale(0.121) translate(0,-5.001px) !important;
+  }
+  #LBM0hBrmV3GGw7gY {
+    left: 50.09px !important;
+    top: 38.427px !important;
+    width: 489.6px !important;
+    transform: scale(0.121) translate(0,0px) !important;
+  }
+  #LBfC01J2RlHJs4Cj {
+    left: 30.203px !important;
+    top: 112.817px !important;
+    width: 159.283px !important;
+    transform: scale(0.374) translate(0,0px) !important;
+  }
+  #LB9Dxl3Y3Q2VysbF > .grupo-interior {
+    width: 130.509px !important;
+    height: 232.016px !important;
+    transform: scale(1,1) !important;
+  }
+  #LB9Dxl3Y3Q2VysbF {
+    left: 25.519px !important;
+    top: 28.714px !important;
+    width: 130.509px !important;
+    height: 232.016px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBdCn98JvDr0bLV3 {
+    left: 226.78px !important;
+    top: 28.708px !important;
+    width: 133.22px !important;
+    height: 232.022px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB92wH0r38LZST7V {
+    left: 237.652px !important;
+    top: 109.423px !important;
+    width: 22.884px !important;
+    height: 17.81px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB0Q2rd7tQfVz1HK {
+    left: 308.196px !important;
+    top: 134.406px !important;
+    width: 40.925px !important;
+    height: 51.773px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBxS0LCYj1PZNKvF {
+    left: 238.862px !important;
+    top: 110.497px !important;
+    width: 103.524px !important;
+    height: 68.695px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBGxnjqspZPvLjs0 {
+    left: 247.726px !important;
+    top: 62.348px !important;
+    width: 685.44px !important;
+    transform: scale(0.128) translate(0,-1px) !important;
+  }
+  #LBSKJKwzdhzN2Lfk {
+    left: 243.13px !important;
+    top: 204.435px !important;
+    width: 758.88px !important;
+    transform: scale(0.128) translate(0,-1px) !important;
+  }
+  #LBhkJBT8XV1Bbddr {
+    left: 156.028px !important;
+    top: 48.731px !important;
+    width: 74.869px !important;
+    height: 2px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBhkJBT8XV1Bbddr {
+    transform-origin: center;
+  }
+  #LBGQ0RVCHH5wlh2Z {
+    left: 306.84px !important;
+    top: 266.279px !important;
+    width: 42.142px !important;
+    height: 2px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LBGQ0RVCHH5wlh2Z {
+    transform-origin: center;
+  }
+  [data-escena="PB2xkYXvy3SGDmRH"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 966.118;
+    width: 100%;
+  }
+  #LBfCncDp4Fr3HXlB {
+    left: 0px !important;
+    top: 0px !important;
+    width: 282.688px !important;
+    height: 357.344px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBRrvB3lLBSHZ3yd {
+    left: 0px !important;
+    top: 0px !important;
+    width: 282.688px !important;
+    height: 357.344px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB1h9WRS3RXBTWKj {
+    left: 78.505px !important;
+    top: 77.768px !important;
+    width: 488.131px !important;
+    transform: scale(0.261) translate(0,-4px) !important;
+  }
+  #LBmvFHFKG72jszFH {
+    left: 59.761px !important;
+    top: 89.509px !important;
+    width: 634.57px !important;
+    transform: scale(0.261) translate(0,-4px) !important;
+  }
+  #LBp54C2s9H4GJ4D2 {
+    left: 66.009px !important;
+    top: 101.249px !important;
+    width: 585.757px !important;
+    transform: scale(0.261) translate(0,-4px) !important;
+  }
+  #LBV2NqPHcSvXj6W8 {
+    left: 56.637px !important;
+    top: 112.989px !important;
+    width: 658.977px !important;
+    transform: scale(0.261) translate(0,-4px) !important;
+  }
+  #LB1CCqNHdHhF2gvM {
+    left: 66.009px !important;
+    top: 124.729px !important;
+    width: 585.757px !important;
+    transform: scale(0.261) translate(0,-4px) !important;
+  }
+  #LBMmqkY8Jl1vRwvP {
+    left: 81.63px !important;
+    top: 136.469px !important;
+    width: 463.724px !important;
+    transform: scale(0.261) translate(0,-4px) !important;
+  }
+  #LB0JZRLwDrjLB6k0 {
+    left: 57.55px !important;
+    top: 267.236px !important;
+    width: 666.827px !important;
+    transform: scale(0.201) translate(0,-16.589px) !important;
+  }
+  #LB2Htyz1cfhgr6qm {
+    left: 61.099px !important;
+    top: 226.194px !important;
+    width: 349.931px !important;
+    transform: scale(0.201) translate(0,-24.28px) !important;
+  }
+  #LB8wx2BTphJDp7xL > .grupo-interior {
+    width: 282.688px !important;
+    height: 357.344px !important;
+    transform: scale(1,1) !important;
+  }
+  #LB8wx2BTphJDp7xL {
+    left: 46.156px !important;
+    top: 44.163px !important;
+    width: 282.688px !important;
+    height: 357.344px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBdx052ffymFt2YS {
+    left: 37.907px !important;
+    top: 416.506px !important;
+    width: 299.186px !important;
+    height: 495.514px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB5Kp42LpMcdzr6X {
+    left: 52.907px !important;
+    top: 423.694px !important;
+    width: 269.186px !important;
+    height: 481.677px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB9wxDDlz6Q2VkSb {
+    left: 0px !important;
+    top: 0px !important;
+    width: 269.186px !important;
+    height: 481.677px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBSmR9YJD4XphtR3 {
+    left: 98.456px !important;
+    top: 175.84px !important;
+    width: 31.752px !important;
+    height: 13.221px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBwwGm4Hp9r6YqyB {
+    left: 134.155px !important;
+    top: 173.487px !important;
+    width: 20.114px !important;
+    height: 14.549px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBjw21tq41GzfNSz {
+    left: 158.104px !important;
+    top: 176.456px !important;
+    width: 12.633px !important;
+    height: 12.185px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBZRWnnC4G1lnGPp {
+    left: 66.319px !important;
+    top: 204.061px !important;
+    width: 529.016px !important;
+    transform: scale(0.261) translate(0,0px) !important;
+  }
+  #LBrz103SJSJpD3bh > .grupo-interior {
+    width: 269.186px !important;
+    height: 481.677px !important;
+    transform: scale(1,1) !important;
+  }
+  #LBrz103SJSJpD3bh {
+    left: 52.907px !important;
+    top: 423.694px !important;
+    width: 269.186px !important;
+    height: 481.677px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PB50Pc5FfJvQMw7d"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 210.835;
+    width: 100%;
+  }
+  #LBb97Js0qQ3B2DyR {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 210.835px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBMh1c2YW73QC8yK {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 119.235px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBSyXX5xYKZvZcZ4 {
+    left: 78.199px !important;
+    top: 118.657px !important;
+    width: 218.602px !important;
+    height: 1px !important;
+    transform: rotate(180deg) !important;
+  }
+  #LBSyXX5xYKZvZcZ4 {
+    transform-origin: center;
+  }
+  #LBf8YYcyDyh4BXJB {
+    left: 53.811px !important;
+    top: 92.089px !important;
+    width: 973.967px !important;
+    transform: scale(0.275) translate(0,-2.591px) !important;
+  }
+  [data-escena="PBBx8FnplK12Qm4b"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 376.082;
+    width: 100%;
+  }
+  #LB3YFYYLrywSn8Dp {
+    left: 15px !important;
+    top: 0px !important;
+    width: 179.132px !important;
+    height: 376.082px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBbBLZKGMsGtkxp9 {
+    left: -146.959px !important;
+    top: 0px !important;
+    width: 668.917px !important;
+    height: 376.082px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBh3NFGLqMhH02wx {
+    left: 101.948px !important;
+    top: 26.759px !important;
+    width: 258.052px !important;
+    height: 322.565px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBHx6rxBSssJyMD0"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1053.72;
+    width: 100%;
+  }
+  #LBZnzSNn1J2wNT5v {
+    left: 17.708px !important;
+    top: 0px !important;
+    width: 339.583px !important;
+    height: 607.467px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBj7cglzSDW6NdpC {
+    left: 15px !important;
+    top: 622.467px !important;
+    width: 345px !important;
+    height: 431.25px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB6vczCKVGlKqLLX {
+    left: -749.594px !important;
+    top: 0px !important;
+    width: 1874.19px !important;
+    height: 1053.72px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PB2Xy5C8DTMfXrRq"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 327.15;
+    width: 100%;
+  }
+  #LBYwRG1Pr9nJ65sv {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 225.624px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBmM13Y9mFd0hWMM {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 69.588px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBzdCKKcjZvWtTTZ {
+    left: 115.621px !important;
+    top: 58.189px !important;
+    width: 531px !important;
+    transform: scale(0.271) translate(0,-2.207px) !important;
+  }
+  #LBK4dKPhrcJZZSX0 {
+    left: 121.229px !important;
+    top: 75.843px !important;
+    width: 574.772px !important;
+    transform: scale(0.231) translate(0,11.339px) !important;
+  }
+  [data-escena="PBkZJSR3NwHLqGgB"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 356.67;
+    width: 100%;
+  }
+  #LBPlFnRhQYcfDz4k {
+    left: 0px !important;
+    top: 195.445px !important;
+    width: 375px !important;
+    height: 92.126px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBBTMXgkMxp2z98W {
+    left: 15.006px !important;
+    top: 33.384px !important;
+    width: 436.172px !important;
+    transform: scale(0.791) translate(0,-1.407px) !important;
+  }
+  [data-escena="PBHZQlYY7bmFqgPg"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 283.034;
+    width: 100%;
+  }
+  #LB7jszPP4FfYjk2Z {
+    left: 0.081px !important;
+    top: 65.473px !important;
+    width: 375px !important;
+    height: 100.137px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBcPPDr5QLfZ6TGn"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 458.15;
+    width: 100%;
+  }
+  #LBsbD0rKVzHTGzwB {
+    left: 15px !important;
+    top: 50.798px !important;
+    width: 436.172px !important;
+    transform: scale(0.791) translate(0,-1.407px) !important;
+  }
+  #LBL43qJm24KM6YDf {
+    left: 0px !important;
+    top: 211.555px !important;
+    width: 375px !important;
+    height: 108.519px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBjDz0kD1VXg3B57"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 290.721;
+    width: 100%;
+  }
+  #LB5Qx6qYvQQnW9xm {
+    left: 0px !important;
+    top: 76.173px !important;
+    width: 375px !important;
+    height: 138.375px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBtJQDVRPwcDpmDZ"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 210.835;
+    width: 100%;
+  }
+  #LBlktrDFQNKYL9wl {
+    left: 0.2px !important;
+    top: -0.112px !important;
+    width: 374.8px !important;
+    height: 210.947px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBYs5Ck75MqmMDn3 {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 210.835px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBBwM1Qj5qRkYZgC {
+    left: 0px !important;
+    top: -0.126px !important;
+    width: 374.913px !important;
+    height: 210.96px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB10dqMVDFPNHHFB {
+    left: 104.425px !important;
+    top: 78.761px !important;
+    width: 605.231px !important;
+    transform: scale(0.275) translate(0,-2.591px) !important;
+  }
+  #LB8CJyyw8BPTCygD {
+    left: 77.369px !important;
+    top: 105.417px !important;
+    width: 519.263px !important;
+    transform: scale(0.275) translate(0,4.05px) !important;
+  }
+  [data-escena="PBqsrDsw56j8Vt47"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1434.82;
+    width: 100%;
+  }
+  #LBmKys2cVRPn3WXH {
+    left: 0px !important;
+    top: -0.764px !important;
+    width: 375px !important;
+    height: 1435.59px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBGyJtXxFDGK8Xgq {
+    left: 34.397px !important;
+    top: 500.193px !important;
+    width: 306.207px !important;
+    height: 434.435px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBV6JbD0jtjhdqsj {
+    left: 34.397px !important;
+    top: 50.758px !important;
+    width: 306.207px !important;
+    height: 434.435px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBhCyJY1k4VCffcX {
+    left: 34.397px !important;
+    top: 949.628px !important;
+    width: 306.207px !important;
+    height: 434.435px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBQMjTtNMDJxKxfw"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1435.21;
+    width: 100%;
+  }
+  #LBkKPssMdjTRn97f {
+    left: 0px !important;
+    top: -0.764px !important;
+    width: 375px !important;
+    height: 1435.97px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBfrvMLSl7llj0Nk {
+    left: 34.342px !important;
+    top: 50.719px !important;
+    width: 306.315px !important;
+    height: 434.589px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBVlL9VdXjfSX0md {
+    left: 34.342px !important;
+    top: 949.898px !important;
+    width: 306.315px !important;
+    height: 434.589px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB883C9lXQGL8M9S {
+    left: 34.342px !important;
+    top: 500.309px !important;
+    width: 306.315px !important;
+    height: 434.589px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBkFwB7fgLKLzFvx"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1410.21;
+    width: 100%;
+  }
+  #LBl4sGcg4HFjWvxR {
+    left: 0px !important;
+    top: -0.751px !important;
+    width: 375px !important;
+    height: 1410.96px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBkHHn9JlmQLprxk {
+    left: 37.87px !important;
+    top: 53.236px !important;
+    width: 299.26px !important;
+    height: 424.58px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBDd03q4ybkNnVYR {
+    left: 37.87px !important;
+    top: 492.816px !important;
+    width: 299.26px !important;
+    height: 424.58px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB8LzYGC8cvjskhs {
+    left: 37.87px !important;
+    top: 932.396px !important;
+    width: 299.26px !important;
+    height: 424.58px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PB0CgvVlyRD8hS16"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1416.38;
+    width: 100%;
+  }
+  #LBL3rCtzXngj2QzK {
+    left: 0px !important;
+    top: -0.754px !important;
+    width: 375px !important;
+    height: 1417.14px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB59CXD4cz7B5H5g {
+    left: 37px !important;
+    top: 52.618px !important;
+    width: 301.001px !important;
+    height: 427.049px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBPMSgcy8jZqbwdZ {
+    left: 37px !important;
+    top: 494.667px !important;
+    width: 301.001px !important;
+    height: 427.049px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBGLjc1gL1hB26H1 {
+    left: 37px !important;
+    top: 936.716px !important;
+    width: 301.001px !important;
+    height: 427.049px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBQljCw2szmpFZP2"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 246.663;
+    width: 100%;
+  }
+  #LBgrcpVgbkdQtt5N {
+    left: 15px !important;
+    top: -3px !important;
+    width: 246.302px !important;
+    height: 249.662px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBd2SJ9zRM23k4qG {
+    left: 148.897px !important;
+    top: 74.818px !important;
+    width: 531px !important;
+    transform: scale(0.423) translate(0,3.733px) !important;
+  }
+  #LBF8hlblnY3fKSCF {
+    left: 165.558px !important;
+    top: 112.086px !important;
+    width: 531px !important;
+    transform: scale(0.361) translate(0,-27.828px) !important;
+  }
+  #LB9XPx1pwMn84D0h {
+    left: 165.558px !important;
+    top: 0px !important;
+    width: 191.488px !important;
+    height: 50.151px !important;
+    transform: rotate(180deg) !important;
+  }
+  #LBWmblJ4hpvgQxJK {
+    left: 172.242px !important;
+    top: -11.96px !important;
+    width: 178.119px !important;
+    height: 46.65px !important;
+    transform: rotate(180deg) !important;
+  }
+  #LB6F03Fm5SxKvMD5 {
+    left: 172.242px !important;
+    top: 156.415px !important;
+    width: 178.119px !important;
+    height: 35.518px !important;
+    transform: rotate(180deg) !important;
+  }
+  [data-escena="PBPF6WWrMqG2l4Ck"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 586.353;
+    width: 100%;
+  }
+  #LBB6lbVXKjtLxLQ6 {
+    left: -333.957px !important;
+    top: -8.453px !important;
+    width: 1042.91px !important;
+    height: 594.807px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBqgP6jNDRvbt4zX {
+    left: 31.233px !important;
+    top: 113.804px !important;
+    width: 395.129px !important;
+    transform: scale(0.791) translate(0,4.383px) !important;
+  }
+  #LBvfmqvgXLLkBdJT {
+    left: 15px !important;
+    top: 223.031px !important;
+    width: 436.172px !important;
+    transform: scale(0.791) translate(0,-1.407px) !important;
+  }
+  [data-escena="PB6yVczkfFqzhJTt"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 521.411;
+    width: 100%;
+  }
+  #LBDmF1myCKq7nxp9 {
+    left: -84.555px !important;
+    top: -214.346px !important;
+    width: 544.109px !important;
+    height: 927.405px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LBqMhJB0bK0P0Sjj {
+    left: 15px !important;
+    top: 0px !important;
+    width: 345px !important;
+    height: 521.411px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBxts11NR48cDRm5"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 1032.65;
+    width: 100%;
+  }
+  #LBzBNCPRjZPd9Gfn {
+    left: -730.857px !important;
+    top: 0px !important;
+    width: 1836.71px !important;
+    height: 1032.65px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBFg7YBs4CzLTjNx {
+    left: 0px !important;
+    top: 0px !important;
+    width: 375px !important;
+    height: 985.656px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB73Q9C7g2jMGpLr {
+    left: 122.172px !important;
+    top: 500.328px !important;
+    width: 130.656px !important;
+    height: 434.615px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBYGpbmG5DNQlv4y {
+    left: 43.715px !important;
+    top: 50.713px !important;
+    width: 287.57px !important;
+    height: 434.615px !important;
+    transform: rotate(0deg) !important;
+  }
+  [data-escena="PBqjmdn04q1sdpMk"] {
+    --ancho-en-uso: 375;
+    --alto-en-uso: 844;
+    width: 100%;
+  }
+  #LBlPSfLF1y0Xwf7f {
+    left: -240.527px !important;
+    top: -322.562px !important;
+    width: 856.053px !important;
+    height: 1501.18px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LBRTWSq2pHcpF3kV {
+    left: -234.5px !important;
+    top: -328.589px !important;
+    width: 844px !important;
+    height: 1501.18px !important;
+    transform: rotate(90deg) !important;
+  }
+  #LBbV0JjL7lr4w7fw {
+    left: 15px !important;
+    top: 0px !important;
+    width: 164.471px !important;
+    height: 218.451px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBztCbNbSHJ8VBHS {
+    left: 179.275px !important;
+    top: 0px !important;
+    width: 59.996px !important;
+    height: 218.451px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LB8pcsN5yd2ygJ7q {
+    left: 206.683px !important;
+    top: 61.677px !important;
+    width: 489.333px !important;
+    transform: scale(0.333) translate(0,-15.453px) !important;
+  }
+  #LBl31TQkVDVmx8Rp {
+    left: 179.471px !important;
+    top: -0.064px !important;
+    width: 35.901px !important;
+    height: 218.451px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBj5C898C8sc7BSS {
+    left: 0px !important;
+    top: 0px !important;
+    width: 356.614px !important;
+    transform: scale(0.284) translate(0,-1.342px) !important;
+  }
+  #LBPLYcdYbthk4kds {
+    left: 0px !important;
+    top: 11.161px !important;
+    width: 356.614px !important;
+    transform: scale(0.284) translate(0,-1.199px) !important;
+  }
+  #LBK4kKMNyhbZ39yC > .grupo-interior {
+    width: 101.436px !important;
+    height: 19.297px !important;
+    transform: scale(1,1) !important;
+  }
+  #LBK4kKMNyhbZ39yC {
+    left: 237.415px !important;
+    top: 141.598px !important;
+    width: 101.436px !important;
+    height: 19.297px !important;
+    transform: rotate(0deg) !important;
+  }
+  #LBHDQmH8KxG2zM6V {
+    left: 0px !important;
+    top: 0px !important;
+    width: 338.025px !important;
+    transform: scale(0.284) translate(0,-1.342px) !important;
+  }
+  #LBFPH7Rm6xSMVZdZ {
+    left: 0px !important;
+    top: 11.375px !important;
+    width: 338.025px !important;
+    transform: scale(0.284) translate(0,-1.102px) !important;
+  }
+  #LBLHcHdJS634TMT0 > .grupo-interior {
+    width: 96.148px !important;
+    height: 18.712px !important;
+    transform: scale(1,1) !important;
+  }
+  #LBLHcHdJS634TMT0 {
+    left: 240.059px !important;
+    top: 109.161px !important;
+    width: 96.148px !important;
+    height: 18.712px !important;
+    transform: rotate(0deg) !important;
+  }
+}

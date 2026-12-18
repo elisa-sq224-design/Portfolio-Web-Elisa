@@ -1,0 +1,638 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  color: #141414;
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* La cabecera queda fija y la página se desplaza por debajo. */
+.portafolio-elisa {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.cabecera {
+  position: relative;
+  z-index: 3;
+  min-height: 56px;
+  background: #0e0e0e;
+  color: #fff;
+  font: 400 24px/1 'Darker Grotesque', Arial, sans-serif;
+  font-kerning: none;
+}
+
+.cabecera nav {
+  display: flex;
+  min-height: 56px;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 16px;
+}
+
+.cabecera a {
+  color: #fff9;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cabecera a:hover, .cabecera a[aria-current="page"] {
+  color: #fff;
+}
+
+.menu {
+  position: relative;
+  z-index: 3;
+  width: 52px;
+  min-height: 56px;
+  margin-left: auto;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.menu span, .menu span::after, .menu span::before {
+  display: block;
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.menu span {
+  position: relative;
+}
+
+.menu span::after, .menu span::before {
+  position: absolute;
+  left: 0;
+  content: '';
+}
+
+.menu span::before {
+  top: -9px;
+}
+.menu span::after {
+  top: 9px;
+}
+
+.desplazamiento {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+/* Las secciones llenan la ventana. En pantallas anchas centro la composición y amplío los fondos. */
+.escena {
+  --ancho-en-uso: var(--ancho);
+  --alto-en-uso: var(--alto);
+  position: relative;
+  width: 100%;
+  max-block-size: calc(var(--alto-en-uso) * 1px);
+  aspect-ratio: var(--ancho-en-uso) / var(--alto-en-uso);
+  margin-inline: auto;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.lienzo {
+  --factor-lienzo: var(--escala, calc(100cqw / (var(--ancho-en-uso) * 1px)));
+  position: absolute;
+  top: 0;
+  left: max(0px, calc((100% - var(--ancho-en-uso) * 1px) / 2));
+  width: calc(var(--ancho-en-uso) * 1px);
+  height: calc(var(--alto-en-uso) * 1px);
+  transform-origin: top left;
+  transform: scale(min(1, var(--factor-lienzo)));
+}
+
+.lienzo > :is(.fondo, .a-sangre) {
+  scale: max(1, var(--factor-lienzo));
+}
+
+.pieza, .recorte, .fondo, .marco-media, .isologo {
+  position: absolute;
+}
+
+.fondo, .marco-media {
+  inset: 0;
+  overflow: hidden;
+}
+
+.fondo {
+  pointer-events: none;
+}
+
+.recorte, .forma > img, .forma > svg {
+  display: block;
+}
+
+.marco-media video, .forma > img, .forma > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.linea {
+  transform-origin: left center;
+}
+
+.texto {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: normal;
+  text-decoration: none;
+}
+
+.texto-interior, .grupo-interior {
+  display: block;
+  transform-origin: top left;
+}
+
+.texto-adaptable, .rotulo-girado {
+  margin: 0;
+  transform-origin: top left;
+  font-kerning: none;
+  font-feature-settings: 'calt' 0, 'clig' 0, 'liga' 0;
+  text-rendering: geometricPrecision;
+}
+
+.texto-adaptable > :is(p, h2) {
+  margin: 0;
+  font: inherit;
+}
+
+.texto-adaptable small {
+  position: relative;
+  top: .25em;
+  font-size: 60%;
+  line-height: 0;
+}
+
+ul.texto-adaptable {
+  list-style: none;
+  padding: 0;
+}
+
+.texto-adaptable li {
+  position: relative;
+  padding-left: 1.7em;
+}
+
+.texto-adaptable li::before {
+  content: "•";
+  position: absolute;
+  left: .45em;
+}
+
+.fondo-animacion {
+  object-fit: cover;
+}
+
+.imagen-recortada {
+  overflow: hidden;
+}
+
+.imagen-recortada img {
+  position: absolute;
+}
+
+/* El texto de Punto de origen fluye de arriba abajo para que sus bloques se separen al envolver. */
+.origen-contenido {
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block-start: 152.67px;
+  color: #000;
+  text-align: center;
+}
+
+.origen-contenido > * {
+  flex: none;
+  margin: 0;
+}
+
+.origen-introduccion {
+  max-inline-size: 1005.9px;
+  font: 500 37.1162px/39px 'Darker Grotesque', sans-serif;
+  letter-spacing: -.02em;
+}
+
+.origen-introduccion strong {
+  font-weight: 600;
+}
+
+.origen-titulo {
+  margin-block-start: 51.21px;
+  font: 400 70.6657px/105px 'Brown Sugar', sans-serif;
+  letter-spacing: -.02em;
+  text-transform: lowercase;
+}
+
+.origen-rotulos {
+  max-inline-size: 100%;
+  margin-block-start: 35.27px;
+  padding: 0;
+  list-style: none;
+  font: 500 31.783px/47px 'Darker Grotesque', sans-serif;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+}
+
+.origen-contenido::after {
+  flex: 1 1 0;
+  inline-size: 3px;
+  margin-block-start: 92.84px;
+  background: #949494;
+  content: '';
+}
+
+/* La caja de cada párrafo deja que el navegador envuelva el texto y forme las líneas. */
+.parrafo-proyecto {
+  padding-block-start: calc(2.4126px * var(--escala-parrafo, 1));
+  font-family: 'Darker Grotesque', sans-serif;
+  font-size: calc(37.1162px * var(--escala-parrafo, 1));
+  line-height: calc(39px * var(--escala-parrafo, 1));
+  letter-spacing: -.02em;
+}
+
+.parrafo-manual {
+  font-weight: 500;
+  color: #000;
+}
+
+.parrafo-graficos {
+  max-inline-size: calc(612px * var(--escala-parrafo, 1));
+  color: #fff;
+}
+
+.parrafo-justificado {
+  text-align: justify;
+  text-align-last: start;
+}
+
+.titulo-packaging {
+  width: 551.1237px;
+  color: #fff;
+  font: 400 94.2944px/141px 'Brown Sugar', sans-serif;
+  letter-spacing: .058em;
+  text-align: left;
+  text-transform: lowercase;
+  transform: scale(var(--escala-titulo-packaging, .6046)) translateY(-21.8792px);
+}
+
+.ficha-packaging-contenido {
+  width: 381.0558px;
+  padding-block-start: 37px;
+  color: #fff;
+  font: 400 35.9998px/37px 'Darker Grotesque', sans-serif;
+  letter-spacing: .023em;
+  transform: scale(var(--escala-ficha-packaging, .8744)) translateY(2.934px);
+}
+
+.ficha-packaging-contenido :is(p, h3, dl, dd) {
+  margin: 0;
+}
+
+.ficha-tecnica {
+  margin-block-start: 27.792px;
+  line-height: 47px;
+  text-align: left;
+}
+
+.ficha-tecnica h3 {
+  font: inherit;
+}
+
+.ficha-tecnica :is(dt, dd) {
+  display: inline;
+}
+
+.texto-natural, .texto-natural > * {
+  font-kerning: none;
+  font-feature-settings: 'calt' 0, 'clig' 0, 'liga' 0;
+  text-rendering: geometricPrecision;
+}
+
+.boton {
+  display: grid;
+  align-content: center;
+  padding: 0 14px;
+  border-radius: 999px;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.boton:hover {
+  filter: brightness(.92);
+}
+
+.reproduccion {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #000c;
+  color: #fff;
+  font: inherit;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.marco-media:hover .reproduccion, .reproduccion:focus-visible {
+  opacity: 1;
+}
+
+/* En pantallas táctiles, el control no puede depender de pasar el puntero. */
+@media (hover: none), (any-pointer: coarse) {
+  .reproduccion:not([hidden]) {
+    opacity: 1;
+  }
+}
+
+/* El fondo se mantiene visible mientras entran las capas de texto y las imágenes. */
+.animaciones .lienzo > .pieza {
+  animation: entrar .62s cubic-bezier(.22, .61, .36, 1) both;
+  animation-delay: calc(var(--orden, 0) * 37ms);
+  animation-play-state: paused;
+}
+
+/* Si se navega con Tab, prevalece la visibilidad del control enfocado. */
+.animaciones .escena:focus-within .lienzo > .pieza {
+  animation: none;
+}
+
+.animaciones .escena.visible .lienzo > .pieza {
+  animation-play-state: running;
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+
+footer {
+  display: flex;
+  min-height: 37px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 18px;
+  background: #000;
+  color: #fff;
+  font-size: 13px;
+}
+
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #fff;
+  box-shadow: 0 0 0 4px #222;
+  outline-offset: 3px;
+}
+
+@media (max-width: 940px) {
+  .cabecera:has(.menu:not([hidden])) {
+    display: flex;
+  }
+
+  .fondo-menu:not([hidden]) {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: #29304270;
+  }
+
+  .cabecera:has(.menu:not([hidden])) nav {
+    display: none;
+    position: fixed;
+    inset: 0 0 0 auto;
+    width: min(100%, 241px);
+    padding: 72px 15px 20px 28px;
+    background: #0e0e0e;
+    overflow: hidden auto;
+  }
+
+  .cabecera:has(.menu[aria-expanded="true"]) nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 41px;
+  }
+
+  .menu[aria-expanded="true"] {
+    transform: translateX(-6px);
+  }
+  .menu[aria-expanded="true"] span {
+    background: transparent;
+  }
+  .menu[aria-expanded="true"] span::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+  .menu[aria-expanded="true"] span::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  .cabecera nav {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .escena {
+    max-block-size: none;
+  }
+
+  .lienzo {
+    left: 0;
+    transform: scale(var(--factor-lienzo));
+  }
+
+  .lienzo > :is(.fondo, .a-sangre) {
+    scale: none;
+  }
+
+  .fondo-cartas {
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .origen-contenido {
+    padding-block-start: 120.8px;
+  }
+
+  .origen-introduccion {
+    max-inline-size: calc(100% - 30px);
+    font-size: 29.3589px;
+    line-height: 30.849px;
+  }
+
+  .origen-titulo {
+    margin-block-start: 8.1px;
+    font-size: 55.8966px;
+    line-height: 83.055px;
+  }
+
+  .origen-titulo span {
+    display: block;
+  }
+
+  .origen-rotulos {
+    margin-block-start: 4.1px;
+    font-size: 25.1404px;
+    line-height: 37.177px;
+  }
+
+  .origen-contenido::after {
+    inline-size: 2px;
+    margin-block-start: 25.9px;
+  }
+
+  .parrafo-manual {
+    --escala-parrafo: .387;
+  }
+  .parrafo-graficos {
+    --escala-parrafo: .354;
+  }
+  .titulo-packaging {
+    --escala-titulo-packaging: .478;
+  }
+  .ficha-packaging-contenido {
+    --escala-ficha-packaging: .692;
+  }
+
+  .recorte-movil {
+    left: var(--imagen-x) !important;
+    top: var(--imagen-y) !important;
+    width: var(--imagen-ancho) !important;
+    height: var(--imagen-alto) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Los enlaces legales comparten el pie existente y se envuelven si no caben. */
+.pie-sitio {
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.pie-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+}
+
+.pie-legal a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.pie-legal a[aria-current="page"] {
+  font-weight: 700;
+}
+
+/* En los avisos uso un documento fluido, sin posicionamiento absoluto. */
+.documento-legal {
+  max-inline-size: 72ch;
+  min-block-size: 70vh;
+  margin-inline: auto;
+  padding: clamp(24px, 6vw, 72px) 20px;
+  color: #141414;
+  font: 400 20px/1.5 'Darker Grotesque', Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.documento-legal h1 {
+  margin-block: 0 24px;
+  color: #a92c05;
+  font: 400 clamp(36px, 6vw, 62px)/1.15 'Brown Sugar', Georgia, serif;
+}
+
+.documento-legal h2 {
+  margin-block: 28px 8px;
+  font-size: 1.35em;
+  line-height: 1.15;
+}
+
+.documento-legal p {
+  margin-block: 0 16px;
+}
+
+.documento-legal a {
+  color: #9c2700;
+  text-underline-offset: .15em;
+}
+
+.estado-verificacion {
+  padding: 10px 14px;
+  border-inline-start: 4px solid #a92c05;
+  background: #fbf3eb;
+}
+
+/* Canva solapa los bordes de las secciones contiguas un píxel. */
+/* El fondo de cada panel llega al borde sin estirar la composicion de Canva. */
+.identidad .escena {
+  min-inline-size: 0;
+  background-color: #fff;
+}
+
+.identidad :is(#inicio, #seccion-4, #seccion-5) { background-color: #ff9327; }
+.identidad :is(#seccion-2, #seccion-3) { background-color: #f5f2f2; }
+.identidad #seccion-6 { background-color: #ed4005; }
+.identidad #seccion-8 { background-color: #fdf6ed; }
+
+.identidad .escena + .escena {
+  margin-top: -1px;
+}
+
+/* En móvil el isologo conserva el centro y escala según la altura de la sección. */
+@media (max-width: 700px) {
+  .identidad [data-escena="PBsQd6GjDQtRlSsD"] {
+    height: min(57vw + 360px, 47vw + 397.3px, 39vw + 431.5px, 30vw + 475px, 23vw + 517px);
+    container-type: size;
+  }
+
+  .identidad [data-escena="PBsQd6GjDQtRlSsD"] .lienzo {
+    left: 50%;
+    transform: scale(calc(100cqh / 573.517px)) translateX(-50%);
+  }
+}

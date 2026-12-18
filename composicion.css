@@ -1,0 +1,2459 @@
+/* Composición de las páginas del portfolio. Las reglas móviles se mantienen en movil.css. */
+
+body .comp-1 {
+  --ancho: 1366;
+  --alto: 768;
+}
+
+body .comp-2 {
+  background: #b4b4b4;
+}
+
+body .comp-3 {
+  left: 0.7301px;
+  top: -0.4089px;
+  width: 1365.2699px;
+  height: 768.4089px;
+  opacity: 0.38;
+}
+
+body .comp-4 {
+  left: -0px;
+  top: 0px;
+  width: 1365.2699px;
+  height: 910.18px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 374.8px;
+  --imagen-alto: 249.861px;
+}
+
+body .comp-5 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 768px;
+  opacity: 0.32;
+}
+
+body .comp-6 {
+  left: -0px;
+  top: 0px;
+  width: 1366px;
+  height: 964.7375px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 375px;
+  --imagen-alto: 264.844px;
+}
+
+body .comp-7 {
+  left: 298.6127px;
+  top: -299.0704px;
+  width: 768.4578px;
+  height: 1365.6831px;
+  transform: rotate(90deg);
+  opacity: 0.21;
+}
+
+body .comp-8 {
+  left: 380.3845px;
+  top: 286.9007px;
+  width: 605.231px;
+  transform: scale(1) translate(0,-2.5943px);
+  font: 400 80.9933px/89px 'Brown Sugar',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.045em;
+  text-align: center;
+}
+
+body .comp-9 {
+  left: 427.5345px;
+  top: 384px;
+  width: 519.263px;
+  transform: scale(1) translate(0,4.0497px);
+  font: 400 80.9933px/89px 'Blosta',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-10 {
+  background: #620a41;
+}
+
+body .comp-11 {
+  left: -0px;
+  top: 0px;
+  width: 1365.2699px;
+  height: 910.18px;
+  --imagen-x: -1087.837px;
+  --imagen-y: 0px;
+  --imagen-ancho: 2550.672px;
+  --imagen-alto: 1700.438px;
+}
+
+body .comp-12 {
+  left: 489.6655px;
+  top: 109.3791px;
+  width: 387.1269px;
+  height: 549.2418px;
+}
+
+body .comp-13 {
+  left: 82.0807px;
+  top: 109.3791px;
+  width: 387.1269px;
+  height: 549.2418px;
+}
+
+body .comp-14 {
+  left: 896.7924px;
+  top: 109.3791px;
+  width: 387.1269px;
+  height: 549.2418px;
+}
+
+body .comp-15 {
+  background: #837eb2;
+}
+
+body .comp-16 {
+  left: -0px;
+  top: 0px;
+  width: 1365.2699px;
+  height: 910.18px;
+  --imagen-x: -1088.18px;
+  --imagen-y: 0px;
+  --imagen-ancho: 2551.359px;
+  --imagen-alto: 1700.906px;
+}
+
+body .comp-17 {
+  left: 74.9969px;
+  top: 109.2816px;
+  width: 387.2644px;
+  height: 549.4369px;
+}
+
+body .comp-18 {
+  left: 903.7388px;
+  top: 109.2816px;
+  width: 387.2644px;
+  height: 549.4369px;
+}
+
+body .comp-19 {
+  left: 489.4744px;
+  top: 109.2816px;
+  width: 387.2644px;
+  height: 549.4369px;
+}
+
+body .comp-20 {
+  background: #326c3f;
+}
+
+body .comp-21 {
+  left: -0px;
+  top: 0px;
+  width: 1365.2699px;
+  height: 910.18px;
+  --imagen-x: -1065.963px;
+  --imagen-y: 0px;
+  --imagen-ancho: 2506.922px;
+  --imagen-alto: 1671.281px;
+}
+
+body .comp-22 {
+  left: 93.4831px;
+  top: 115.646px;
+  width: 378.3446px;
+  height: 536.7818px;
+}
+
+body .comp-23 {
+  left: 493.8277px;
+  top: 115.646px;
+  width: 378.3446px;
+  height: 536.7818px;
+}
+
+body .comp-24 {
+  left: 894.0319px;
+  top: 115.6091px;
+  width: 378.3446px;
+  height: 536.7818px;
+}
+
+body .comp-25 {
+  background: #a61e23;
+}
+
+body .comp-26 {
+  left: -0px;
+  top: 0px;
+  width: 1365.2699px;
+  height: 910.18px;
+  --imagen-x: -1071.449px;
+  --imagen-y: 0px;
+  --imagen-ancho: 2517.891px;
+  --imagen-alto: 1678.594px;
+}
+
+body .comp-27 {
+  left: 84.1433px;
+  top: 114.0824px;
+  width: 380.5451px;
+  height: 539.9038px;
+}
+
+body .comp-28 {
+  left: 492.7275px;
+  top: 114.0138px;
+  width: 380.5451px;
+  height: 539.9038px;
+}
+
+body .comp-29 {
+  left: 901.3116px;
+  top: 114.0138px;
+  width: 380.5451px;
+  height: 539.9038px;
+}
+
+body .comp-30 {
+  --ancho: 1366;
+  --alto: 684;
+}
+
+body .comp-31 {
+  background: #dadada;
+}
+
+body .comp-32 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 2069.697px;
+  --imagen-x: -58.802px;
+  --imagen-y: 0px;
+  --imagen-ancho: 492.594px;
+  --imagen-alto: 746.359px;
+}
+
+body .comp-33 {
+  left: -0px;
+  top: -8.3181px;
+  width: 683px;
+  height: 692.3181px;
+  opacity: 0.55;
+  background: #040000;
+}
+
+body .comp-34 {
+  left: 371.298px;
+  top: 207.4702px;
+  width: 531px;
+  transform: scale(1.174) translate(0,3.7333px);
+  font: 400 74.6664px/82px 'Blosta',sans-serif;
+  color: #af0203;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-35 {
+  left: 417.5px;
+  top: 312.5058px;
+  width: 531px;
+  transform: scale(1) translate(0,-27.8431px);
+  font: 400 119.997px/179px 'Brown Sugar',sans-serif;
+  color: #af0203;
+  letter-spacing: -0.02em;
+  font-kerning: normal;
+  text-align: center;
+}
+
+body .comp-36 {
+  left: 417.5px;
+  top: -0px;
+  width: 531px;
+  height: 139.07px;
+  transform: rotate(-180deg);
+  opacity: 0.3;
+}
+
+body .comp-37 {
+  left: 436.036px;
+  top: -33.1657px;
+  width: 493.928px;
+  height: 129.3608px;
+  transform: rotate(-180deg);
+  opacity: 0.3;
+}
+
+body .comp-38 {
+  left: 436.036px;
+  top: 433.7423px;
+  width: 493.928px;
+  height: 98.4921px;
+  transform: rotate(-180deg);
+  opacity: 0.55;
+  background: #af0203;
+  border-radius: 49.246px;
+}
+
+body .comp-39 {
+  background: #020000;
+}
+
+body .comp-40 {
+  left: 293.4639px;
+  top: -304.5361px;
+  width: 779.0722px;
+  height: 1366px;
+  transform: rotate(90deg);
+  opacity: 0.38;
+}
+
+body .comp-41 {
+  left: 0px;
+  top: -0px;
+  width: 910.6667px;
+  height: 1366px;
+  --imagen-x: -0.001px;
+  --imagen-y: 0.001px;
+  --imagen-ancho: 1042.91px;
+  --imagen-alto: 695.268px;
+}
+
+body .comp-42 {
+  left: 485.4353px;
+  top: 143.8788px;
+  width: 395.1295px;
+  transform: scale(1) translate(0,4.383px);
+  font: 400 87.6598px/96px 'Blosta',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-43 {
+  left: 420.7044px;
+  top: 344.6633px;
+  width: 524.5911px;
+  transform: scale(1) translate(0,-1.4066px);
+  font: 400 28.1325px/36px 'Darker Grotesque',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-44 {
+  margin-top: 36px;
+}
+
+body .comp-45 {
+  left: 282.2833px;
+  top: -315.7167px;
+  width: 801.4335px;
+  height: 1366px;
+  transform: rotate(90deg);
+  opacity: 0.72;
+}
+
+body .comp-46 {
+  left: -13.6297%;
+  top: 0%;
+  width: 113.6297%;
+  height: 100%;
+}
+
+body .comp-47 {
+  left: 428.92px;
+  top: 0px;
+  width: 508.16px;
+  height: 768px;
+}
+
+body .comp-48 {
+  left: -0px;
+  top: 0px;
+  width: 508.16px;
+  height: 768px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 345px;
+  --imagen-alto: 521.406px;
+}
+
+body .comp-49 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 768px;
+  opacity: 0.4;
+}
+
+body .comp-50 {
+  left: -0px;
+  top: -630.9416px;
+  width: 1366px;
+  height: 2043.8903px;
+  --imagen-x: 0px;
+  --imagen-y: -848.362px;
+  --imagen-ancho: 1836.71px;
+  --imagen-alto: 2748.198px;
+}
+
+body .comp-51 {
+  left: 0px;
+  top: -0px;
+  width: 1366px;
+  height: 708.5904px;
+  opacity: 0.29;
+}
+
+body .comp-52 {
+  left: 0px;
+  top: -101.0381px;
+  width: 1366px;
+  height: 910.6667px;
+  --imagen-x: -643.996px;
+  --imagen-y: -123.005px;
+  --imagen-ancho: 1662.984px;
+  --imagen-alto: 1108.656px;
+}
+
+body .comp-53 {
+  left: 786.6228px;
+  top: 109.2655px;
+  width: 165.1841px;
+  height: 549.469px;
+}
+
+body .comp-54 {
+  left: -0px;
+  top: 0px;
+  width: 165.1841px;
+  height: 549.469px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 130.656px;
+  --imagen-alto: 434.66px;
+}
+
+body .comp-55 {
+  left: 319.4347px;
+  top: 109.2655px;
+  width: 363.5653px;
+  height: 549.469px;
+}
+
+body .comp-56 {
+  left: -0px;
+  top: 0px;
+  width: 363.5653px;
+  height: 549.469px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 287.571px;
+  --imagen-alto: 434.62px;
+}
+
+body .comp-57 {
+  background: #a30c07;
+}
+
+body .comp-58 {
+  left: 293.5161px;
+  top: -293.5161px;
+  width: 778.9678px;
+  height: 1366px;
+  transform: rotate(90deg);
+  opacity: 0.12;
+}
+
+body .comp-59 {
+  left: -10.0174%;
+  top: -2.0734%;
+  width: 133.4781%;
+  height: 109.4175%;
+}
+
+body .comp-60 {
+  left: 299px;
+  top: -299px;
+  width: 768px;
+  height: 1366px;
+  transform: rotate(90deg);
+  opacity: 0.07;
+}
+
+body .comp-61 {
+  left: -11.5885%;
+  top: -11.9257%;
+  width: 111.5885%;
+  height: 125.4758%;
+}
+
+body .comp-62 {
+  left: 0px;
+  top: -0px;
+  width: 578.2244px;
+  height: 768px;
+}
+
+body .comp-63 {
+  left: 0px;
+  top: -0px;
+  width: 629.5614px;
+  height: 839.4152px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 179.065px;
+  --imagen-alto: 238.753px;
+}
+
+body .comp-64 {
+  left: 299px;
+  top: 278.5378px;
+  width: 768px;
+  height: 210.9243px;
+  transform: rotate(90deg);
+  opacity: 0.38;
+}
+
+body .comp-65 {
+  left: 0px;
+  top: -343.2661px;
+  width: 857px;
+  height: 571.3333px;
+  --imagen-x: -4.872px;
+  --imagen-y: -0.005px;
+  --imagen-ancho: 162.53px;
+  --imagen-alto: 243.811px;
+}
+
+body .comp-66 {
+  left: 673.8942px;
+  top: 216.8342px;
+  width: 489.3334px;
+  transform: scale(1.1704) translate(0,-15.4688px);
+  font: 400 66.6669px/100px 'Brown Sugar',sans-serif;
+  color: #e3e0e0;
+  letter-spacing: -0.02em;
+  font-kerning: normal;
+  text-align: center;
+}
+
+body .comp-67 {
+  left: 257.3332px;
+  top: 320.6645px;
+  width: 768px;
+  height: 126.2175px;
+  transform: rotate(90deg);
+  opacity: 0.38;
+}
+
+body .comp-68 {
+  left: 0px;
+  top: -463.346px;
+  width: 891.1307px;
+  height: 594.0871px;
+  --imagen-x: -1.282px;
+  --imagen-y: -0.004px;
+  --imagen-ancho: 169.02px;
+  --imagen-alto: 253.545px;
+}
+
+body .comp-69 {
+  left: 781.939px;
+  top: 497.8114px;
+  width: 356.6141px;
+  height: 67.8405px;
+}
+
+body .comp-70 {
+  width: 357.0009px;
+  height: 67.9141px;
+  transform: scale(0.9989,0.9989);
+}
+
+body .comp-71 {
+  left: 0px;
+  top: -0px;
+  width: 356.6141px;
+  transform: scale(1.0011) translate(0,-1.3418px);
+  font: 600 26.8352px/34px 'Darker Grotesque',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body .comp-72 {
+  left: 0px;
+  top: 39.2804px;
+  width: 356.6141px;
+  transform: scale(1.0011) translate(0,-1.1987px);
+  font: 400 23.9738px/31px 'Darker Grotesque',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-73 {
+  left: 791.2335px;
+  top: 383.7733px;
+  width: 338.0251px;
+  height: 65.7867px;
+}
+
+body .comp-74 {
+  width: 403.083px;
+  height: 78.4483px;
+  transform: scale(0.8386,0.8386);
+}
+
+body .comp-75 {
+  left: 0px;
+  top: 0px;
+  width: 338.0251px;
+  transform: scale(1.1925) translate(0,-1.3418px);
+  font: 600 26.8352px/34px 'Darker Grotesque',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body .comp-76 {
+  left: 0px;
+  top: 47.6862px;
+  width: 338.0251px;
+  transform: scale(1.1925) translate(0,-1.1015px);
+  font: 400 22.0298px/28px 'Darker Grotesque',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-77 {
+  background: #ff9327;
+}
+
+body .comp-78 {
+  left: 0px;
+  top: -18.97px;
+  width: 1366px;
+  height: 805.94px;
+  --imagen-x: -255.676px;
+  --imagen-y: 0px;
+  --imagen-ancho: 886.344px;
+  --imagen-alto: 522.938px;
+}
+
+body .comp-79 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 768px;
+  opacity: 0.25;
+  background: #fd972c;
+}
+
+body .comp-80 {
+  left: 169.9489px;
+  top: 533.2661px;
+  width: 792.6172px;
+  height: 89.3706px;
+  opacity: 0.58;
+  background: #ff9327;
+  border-radius: 44.6853px;
+}
+
+body .comp-81 {
+  left: 264.0736px;
+  top: 486.2927px;
+  width: 531px;
+  transform: scale(1.1453) translate(-.8533px,-19.8px);
+  text-shadow: 1.26px 2.47px #94949480,2.52px 4.94px #9494944d;
+  font: 400 85.3333px/127px 'Brown Sugar',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  font-kerning: normal;
+  text-align: center;
+}
+
+body .comp-82 {
+  left: 505.4112px;
+  top: 384px;
+  width: 94.0499px;
+  height: 71.2927px;
+}
+
+body .comp-83 {
+  left: 322.6797px;
+  top: 532.7661px;
+  width: 484.96px;
+  height: 1px;
+  transform: rotate(0deg);
+  background: #ffffff;
+}
+
+body .comp-84 {
+  left: 251.7423px;
+  top: 564.5683px;
+  width: 552.5331px;
+  transform: scale(1.1453) translate(-.8533px,-19.8px);
+  text-shadow: 1.26px 2.47px #94949480,2.52px 4.94px #9494944d;
+  font: 400 85.3333px/127px 'Brown Sugar',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  font-kerning: normal;
+  text-align: center;
+}
+
+body .comp-85 {
+  background: #f5f2f2;
+}
+
+body .comp-86 {
+  left: 0px;
+  top: -0px;
+  width: 1366px;
+  height: 768px;
+  opacity: 0.12;
+}
+
+body .comp-87 {
+  left: 0px;
+  top: -425.1534px;
+  width: 1366px;
+  height: 2390.5px;
+  --imagen-x: 0px;
+  --imagen-y: -409.47px;
+  --imagen-ancho: 1315.61px;
+  --imagen-alto: 2302.314px;
+}
+
+body .comp-88 {
+  --ancho: 1366;
+  --alto: 767;
+}
+
+body .comp-89 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 767px;
+  opacity: 0.05;
+}
+
+body .comp-90 {
+  left: 0;
+  top: -1199.5475px;
+  width: 1366px;
+  height: 2390.5px;
+  --imagen-x: 0px;
+  --imagen-y: -896.943px;
+  --imagen-ancho: 1021.41px;
+  --imagen-alto: 1787.476px;
+}
+
+body .comp-91 {
+  left: 504.1988px;
+  top: 201.8169px;
+  width: 357.6024px;
+  height: 433.5912px;
+}
+
+body .comp-92 {
+  left: 504.1988px;
+  top: 81.7px;
+  width: 357.6024px;
+  transform: scale(1) translate(0,-8.1553px);
+  font: 500 54.3688px/81px 'Darker Grotesque',sans-serif;
+  color: #737373;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-93 {
+  left: 683px;
+  top: 77.2px;
+  width: 123.6754px;
+  height: 3px;
+  transform: rotate(-90deg);
+  background: #949494;
+}
+
+body .comp-94 {
+  left: 683px;
+  top: 799.2823px;
+  width: 142.1792px;
+  height: 6px;
+  transform: rotate(-90deg);
+  background: #fc9d3d;
+}
+
+body .comp-95 {
+  left: 475.3787px;
+  top: 168.76px;
+  width: 899.1406px;
+  height: 604.9721px;
+  opacity: 0.1;
+}
+
+body .comp-96 {
+  left: -479.926px;
+  top: -335.6326px;
+  width: 1379.0666px;
+  height: 1379.0666px;
+  --imagen-x: -185.911px;
+  --imagen-y: -130.015px;
+  --imagen-ancho: 534.208px;
+  --imagen-alto: 534.208px;
+}
+
+body .comp-97 {
+  left: 580.3938px;
+  top: 112.1007px;
+  width: 263.7307px;
+  transform: scale(1.5165) translate(0,-16.3967px);
+  font: 400 70.6657px/105px 'Brown Sugar',sans-serif;
+  color: #000000;
+  letter-spacing: -0.02em;
+}
+
+body .comp-98 {
+  left: 683px;
+  top: 128.6967px;
+  width: 136.3377px;
+  height: 6px;
+  transform: rotate(-90deg);
+  background: #000000;
+}
+
+body .comp-99 {
+  left: 580.3938px;
+  top: 310.1329px;
+  width: 571.0376px;
+}
+
+body .comp-100 {
+  left: -0px;
+  top: 0px;
+  width: 1366px;
+  height: 768px;
+}
+
+body .comp-101 {
+  left: 0px;
+  top: -122.8097px;
+  width: 1366px;
+  height: 1024.5px;
+  --imagen-x: 0px;
+  --imagen-y: -33.714px;
+  --imagen-ancho: 375px;
+  --imagen-alto: 281.25px;
+}
+
+body .comp-102 {
+  background: #ed4005;
+}
+
+body .comp-103 {
+  left: 110.4418px;
+  top: 227.3114px;
+  width: 899.1406px;
+  height: 540.6886px;
+  opacity: 0.1;
+}
+
+body .comp-104 {
+  left: -413.4259px;
+  top: -399.9161px;
+  width: 1379.0666px;
+  height: 1379.0666px;
+  --imagen-x: -146.358px;
+  --imagen-y: -141.575px;
+  --imagen-ancho: 488.203px;
+  --imagen-alto: 488.203px;
+}
+
+body .comp-105 {
+  left: 284.2084px;
+  top: 547.5613px;
+  width: 734.6743px;
+  transform: scale(1.2238) translate(0,-15.4688px);
+  font: 400 66.6669px/100px 'Brown Sugar',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-106 {
+  left: 479.6885px;
+  top: 806.1351px;
+  width: 136.3377px;
+  height: 4px;
+  transform: rotate(-90deg);
+  background: #ffffff;
+}
+
+body .comp-107 {
+  left: 284.2084px;
+  top: 323.0874px;
+  width: 630.8877px;
+}
+
+body .comp-108 {
+  background: #ffffff;
+}
+
+body .comp-109 {
+  left: 120.3373px;
+  top: 36.8099px;
+  width: 196.1863px;
+  height: 346.6435px;
+}
+
+body .comp-110 {
+  left: -16.3299px;
+  top: 445.7348px;
+  width: 347.1343px;
+  height: 331.6593px;
+}
+
+body .comp-111 {
+  left: 401.0631px;
+  top: 124.3013px;
+  width: 223.2584px;
+  height: 241.8938px;
+}
+
+body .comp-112 {
+  left: 366.6222px;
+  top: 407.533px;
+  width: 286.8138px;
+  height: 256.2478px;
+}
+
+body .comp-113 {
+  left: 687.8566px;
+  top: 121.8617px;
+  width: 270.9297px;
+  height: 243.0512px;
+}
+
+body .comp-114 {
+  left: 996.137px;
+  top: 149.7158px;
+  width: 262.8264px;
+  height: 206.4229px;
+}
+
+body .comp-115 {
+  left: 748.1569px;
+  top: 487.8449px;
+  width: 460.4935px;
+  transform: scale(1) translate(0,14.5412px);
+  font: 400 76.5325px/62px 'Darker Grotesque',sans-serif;
+  color: #ff2424;
+  letter-spacing: 0.101em;
+}
+
+body .comp-116 {
+  color: #ff7d08;
+}
+
+body .comp-117 {
+  left: 479.6885px;
+  top: 74.8px;
+  width: 76.7839px;
+  height: 4px;
+  transform: rotate(-90deg);
+  background: #ed4005;
+}
+
+body .comp-118 {
+  background: #fdf6ed;
+}
+
+body .comp-119 {
+  left: 152.7412px;
+  top: 42.2174px;
+  width: 1060.5175px;
+  height: 684.1135px;
+}
+
+body .comp-120 {
+  left: -0.2909%;
+  top: -0.2777%;
+  width: 100.5817%;
+  height: 100.2777%;
+}
+
+body .comp-121 {
+  left: 1044.0287px;
+  top: 261.5468px;
+  width: 460.4935px;
+  height: 91px;
+  transform: rotate(90deg);
+}
+
+body .comp-122 {
+  width: 460.4935px;
+  font: 400 76.5325px/91px 'Darker Grotesque',sans-serif;
+  color: #ff7d08;
+  letter-spacing: 0.101em;
+}
+
+body .comp-123 {
+  left: 17.0892px;
+  top: 63.6516px;
+  width: 847.7559px;
+  height: 703.426px;
+}
+
+body .comp-124 {
+  left: -0.234%;
+  top: -0.0001%;
+  width: 100.234%;
+  height: 100.0002%;
+}
+
+body .comp-125 {
+  left: 93.9252px;
+  top: 123.0734px;
+  width: 676.1547px;
+  height: 1.7361px;
+  background: #f8a731;
+}
+
+body .comp-126 {
+  left: 819.6947px;
+  top: 161.3551px;
+  width: 1.7361px;
+  height: 425.1587px;
+  background: #f8a731;
+}
+
+body .comp-127 {
+  left: 881.8451px;
+  top: 0px;
+  width: 484.1549px;
+  height: 767.0776px;
+  background: #f49738;
+}
+
+body .comp-128 {
+  left: 405.56px;
+  top: 97.2102px;
+  width: 37.636px;
+  transform: scale(1.3553) translate(0,-0.561px);
+  font: 400 8.9712px/12px 'IBM Plex Sans Condensed',sans-serif;
+  color: #f8a731;
+  letter-spacing: 0.001em;
+}
+
+body .comp-129 {
+  left: 820.4252px;
+  top: 365.943px;
+  width: 51.008px;
+  height: 14.7429px;
+  transform: rotate(90deg);
+}
+
+body .comp-130 {
+  width: 37.636px;
+  transform: scale(1.3553) translate(0,-0.561px);
+  font: 400 8.9712px/12px 'IBM Plex Sans Condensed',sans-serif;
+  color: #f8a731;
+  letter-spacing: 0.001em;
+}
+
+body .comp-131 {
+  left: 956.0046px;
+  top: 130.7137px;
+  width: 333.1954px;
+}
+
+body .comp-132 {
+  left: 956.0046px;
+  top: 198.8563px;
+  width: 333.1954px;
+}
+
+body .comp-133 {
+  left: 0px;
+  top: 0.0003px;
+  width: 726.6385px;
+  height: 768.3584px;
+}
+
+body .comp-134 {
+  left: -0.0167%;
+  top: -0.9201%;
+  width: 100.0173%;
+  height: 99.741%;
+}
+
+body .comp-135 {
+  left: 681.0788px;
+  top: 0.0003px;
+  width: 684.9212px;
+  height: 768.3584px;
+}
+
+body .comp-136 {
+  left: -0.0008%;
+  top: -0.9719%;
+  width: 100.0016%;
+  height: 99.4486%;
+}
+
+body .comp-137 {
+  background: #414141;
+}
+
+body .comp-138 {
+  left: -0px;
+  top: 0px;
+  width: 1366px;
+  height: 639.6442px;
+  opacity: 0.08;
+}
+
+body .comp-139 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 1024.5px;
+  --imagen-x: -352.734px;
+  --imagen-y: 0px;
+  --imagen-ancho: 1080.453px;
+  --imagen-alto: 810.344px;
+}
+
+body .comp-140 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 301.7678px;
+  opacity: 0.19;
+}
+
+body .comp-141 {
+  left: 0px;
+  top: -0px;
+  width: 1366px;
+  height: 964.7375px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 375px;
+  --imagen-alto: 264.844px;
+}
+
+body .comp-142 {
+  left: 371.298px;
+  top: 252.3349px;
+  width: 531px;
+  transform: scale(1.174) translate(0,-2.2098px);
+  font: 400 68.9881px/75px 'Brown Sugar',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.045em;
+  text-align: end;
+}
+
+body .comp-143 {
+  left: 395.6138px;
+  top: 328.8943px;
+  width: 574.7724px;
+  transform: scale(1) translate(0,11.3391px);
+  font: 400 80.9933px/74px 'Blosta',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.015em;
+  text-align: center;
+}
+
+body .comp-144 {
+  left: 0px;
+  top: 293.3669px;
+  width: 1366px;
+  height: 364.7672px;
+  opacity: 0.37;
+  background: #8a8984;
+}
+
+body .comp-166 {
+  left: 298.7714px;
+  top: 42.2066px;
+  width: 768.4572px;
+  transform: scale(1) translate(0,-1.4066px);
+  font: 500 28.1325px/36px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-167 {
+  font-weight: 600;
+}
+
+body .comp-170 {
+  --ancho: 1366;
+  --alto: 1031;
+}
+
+body .comp-171 {
+  left: 0.2948px;
+  top: 238.4951px;
+  width: 1366px;
+  height: 364.7672px;
+  opacity: 0.37;
+  background: #67997f;
+}
+
+body .comp-204 {
+  --ancho: 1366;
+  --alto: 1194;
+}
+
+body .comp-205 {
+  background: #3d796f;
+}
+
+body .comp-206 {
+  left: 298.7714px;
+  top: 64.2224px;
+  width: 768.4572px;
+  transform: scale(1) translate(0,-1.4066px);
+  font: 500 28.1325px/36px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-207 {
+  left: 0px;
+  top: 429.9812px;
+  width: 1366px;
+  height: 429.6712px;
+  opacity: 0.23;
+}
+
+body .comp-208 {
+  left: -14.0463px;
+  top: -591.1109px;
+  width: 1887.8327px;
+  height: 1057.9729px;
+  --imagen-x: 0px;
+  --imagen-y: -159.004px;
+  --imagen-ancho: 507.797px;
+  --imagen-alto: 284.578px;
+}
+
+body .comp-323 {
+  --ancho: 1366;
+  --alto: 1059;
+}
+
+body .comp-324 {
+  background: #05a69b;
+}
+
+body .comp-325 {
+  left: 0px;
+  top: 277.4735px;
+  width: 1366px;
+  height: 504.0529px;
+  opacity: 0.23;
+}
+
+body .comp-326 {
+  left: -14.0463px;
+  top: -553.92px;
+  width: 1887.8327px;
+  height: 1057.9729px;
+  --imagen-x: -3.856px;
+  --imagen-y: -152.064px;
+  --imagen-ancho: 518.25px;
+  --imagen-alto: 290.438px;
+}
+
+body .comp-370 {
+  background: #333f59;
+}
+
+body .comp-371 {
+  left: 299px;
+  top: -299px;
+  width: 768px;
+  height: 1366px;
+  transform: rotate(90deg);
+  opacity: 0.66;
+}
+
+body .comp-372 {
+  left: -0.0248%;
+  top: 0%;
+  width: 100.0488%;
+  height: 100.0489%;
+}
+
+body .comp-373 {
+  left: 382.1914px;
+  top: 475.7942px;
+  width: 857.5828px;
+  transform: scale(1) translate(0,-2.5943px);
+  font: 400 80.9933px/89px 'Brown Sugar',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.045em;
+  text-align: end;
+}
+
+body .comp-374 {
+  left: 689px;
+  top: 546.3101px;
+  width: 519.263px;
+  transform: scale(1) translate(0,4.0497px);
+  font: 400 80.9933px/89px 'Blosta',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: -0.02em;
+  text-align: end;
+}
+
+body .comp-375 {
+  left: 757.9361px;
+  top: 351.827px;
+  width: 444.413px;
+  transform: scale(1) translate(0,-1.4066px);
+  font: 500 28.1325px/36px 'Darker Grotesque',sans-serif;
+  color: #2f3f5b;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-376 {
+  left: 757.9361px;
+  top: 168.2292px;
+  width: 444.413px;
+  transform: scale(1) translate(0,-2.6928px);
+  font: 400 84.0684px/92px 'Brown Sugar',sans-serif;
+  color: #2f3f5b;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-377 {
+  left: 336.3556px;
+  top: 766px;
+  width: 103.942px;
+  height: 4px;
+  transform: rotate(-90deg);
+  background: #333f59;
+}
+
+body .comp-378 {
+  left: 258.6078px;
+  top: 76.8px;
+  width: 345.6003px;
+  height: 614.4px;
+}
+
+body .comp-379 {
+  width: 344.5288px;
+  height: 612.4951px;
+  transform: scale(1.0031,1.0031);
+}
+
+body .comp-380 {
+  left: 0px;
+  top: 0px;
+  width: 344.5285px;
+  height: 611.2825px;
+  background: #25314c;
+}
+
+body .comp-381 {
+  left: 0.6324px;
+  top: 0px;
+  width: 343.8964px;
+  height: 611.2825px;
+  opacity: 0.22;
+  background: #2f3f5b;
+}
+
+body .comp-382 {
+  left: 0px;
+  top: 0px;
+  width: 344.5285px;
+  height: 612.4951px;
+}
+
+body .comp-383 {
+  left: 97.2735px;
+  top: 87.3255px;
+  width: 150.6142px;
+  height: 40.1837px;
+  transform: rotate(0deg);
+}
+
+body .comp-384 {
+  left: 72.8857px;
+  top: 456.0005px;
+  width: 127.5072px;
+  transform: scale(1.3725) translate(0,3.4754px);
+  font: 700 20.8105px/18px 'Source Serif Pro',sans-serif;
+  color: #ffffff;
+}
+
+body .comp-385 {
+  left: 228.6495px;
+  top: 0.0161px;
+  width: 405.5169px;
+  height: 771.5489px;
+  background: #2f3f5b;
+}
+
+body .comp-386 {
+  left: 256.7964px;
+  top: 76.8161px;
+  width: 349.2231px;
+  height: 620.8406px;
+}
+
+body .comp-387 {
+  width: 349.2231px;
+  height: 620.8406px;
+  transform: scale(1,1);
+}
+
+body .comp-388 {
+  left: -0px;
+  top: 0px;
+  width: 349.2231px;
+  height: 620.8406px;
+}
+
+body .comp-389 {
+  left: 52.3794px;
+  top: 227.2828px;
+  width: 244.4637px;
+  height: 33.2864px;
+  background: #333f59;
+}
+
+body .comp-390 {
+  left: 111.6422px;
+  top: 233.5408px;
+  width: 397.8px;
+  transform: scale(0.3229) translate(0,-5px);
+  font: italic 400 50px/70px 'Montserrat',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.055em;
+}
+
+body .comp-391 {
+  left: 107.1374px;
+  top: 81.4109px;
+  width: 336.6px;
+  transform: scale(0.3229) translate(0,-5px);
+  font: italic 400 50px/70px 'Montserrat',sans-serif;
+  color: #2f3f5b;
+  letter-spacing: 0.055em;
+}
+
+body .comp-392 {
+  left: 134.0331px;
+  top: 102.8238px;
+  width: 489.6px;
+  transform: scale(0.3229) translate(0,0px);
+  font: italic 400 50px/60px 'Montserrat',sans-serif;
+  color: #2f3f5b;
+  letter-spacing: 0.055em;
+}
+
+body .comp-393 {
+  left: 80.819px;
+  top: 301.882px;
+  width: 159.2826px;
+  font: italic 400 15.5004px/18px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-394 {
+  left: 795.3432px;
+  top: 76.8px;
+  width: 356.4761px;
+  height: 620.8567px;
+  background: #2f3f5b;
+}
+
+body .comp-395 {
+  left: 824.4341px;
+  top: 292.7822px;
+  width: 61.2341px;
+  height: 47.6578px;
+  background: #ffffff;
+}
+
+body .comp-396 {
+  left: 1013.1998px;
+  top: 359.6342px;
+  width: 109.5086px;
+  height: 138.5379px;
+  background: #ffffff;
+}
+
+body .comp-397 {
+  left: 827.6728px;
+  top: 295.6561px;
+  width: 277.0139px;
+  height: 183.8179px;
+}
+
+body .comp-398 {
+  left: 851.3913px;
+  top: 166.8168px;
+  width: 685.44px;
+  transform: scale(0.3416) translate(0,-1px);
+  font: italic 400 40px/50px 'Montserrat',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.055em;
+  text-align: center;
+}
+
+body .comp-399 {
+  left: 839.0924px;
+  top: 547.0215px;
+  width: 758.88px;
+  transform: scale(0.3416) translate(0,-1px);
+  font: italic 400 40px/50px 'Montserrat',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.055em;
+  text-align: center;
+}
+
+body .comp-400 {
+  left: 606.0195px;
+  top: 131.0541px;
+  width: 200.3393px;
+  height: 4px;
+  transform: rotate(0deg);
+  background: #333f59;
+}
+
+body .comp-401 {
+  left: 1065.9541px;
+  top: 656.8002px;
+  width: 112.7648px;
+  height: 4px;
+  transform: rotate(90deg);
+  background: #333f59;
+}
+
+body .comp-402 {
+  background: #2f3f5b;
+}
+
+body .comp-403 {
+  left: 246.4347px;
+  top: 55.8333px;
+  width: 357.3936px;
+  height: 635.3667px;
+}
+
+body .comp-404 {
+  width: 433.0308px;
+  height: 769.8328px;
+  transform: scale(0.8253,0.8253);
+}
+
+body .comp-405 {
+  left: 0px;
+  top: 0px;
+  width: 433.0308px;
+  height: 769.8328px;
+  background: #ffffff;
+}
+
+body .comp-406 {
+  left: 0px;
+  top: 0px;
+  width: 433.0308px;
+  height: 769.8324px;
+}
+
+body .comp-407 {
+  left: 120.8052px;
+  top: 119.128px;
+  width: 488.131px;
+  transform: scale(0.4) translate(0,-4px);
+  font: italic 400 40px/56px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-408 {
+  left: 92.0916px;
+  top: 137.112px;
+  width: 634.57px;
+  transform: scale(0.4) translate(0,-4px);
+  font: italic 400 40px/56px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-409 {
+  left: 101.6628px;
+  top: 155.096px;
+  width: 585.757px;
+  transform: scale(0.4) translate(0,-4px);
+  font: italic 400 40px/56px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-410 {
+  left: 87.306px;
+  top: 173.08px;
+  width: 658.977px;
+  transform: scale(0.4) translate(0,-4px);
+  font: italic 400 40px/56px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-411 {
+  left: 101.6628px;
+  top: 191.064px;
+  width: 585.757px;
+  transform: scale(0.4) translate(0,-4px);
+  font: italic 400 40px/56px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-412 {
+  left: 125.5908px;
+  top: 209.048px;
+  width: 463.724px;
+  transform: scale(0.4) translate(0,-4px);
+  font: italic 400 40px/56px 'Montserrat',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.055em;
+}
+
+body .comp-413 {
+  left: 81.6412px;
+  top: 631.8024px;
+  width: 666.827px;
+  transform: scale(0.3076) translate(0,-16.469px);
+  font: 700 165.885px/232px 'Source Serif Pro',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.025em;
+}
+
+body .comp-414 {
+  left: 87.0767px;
+  top: 568.9328px;
+  width: 349.931px;
+  transform: scale(0.3076) translate(0,-23.823px);
+  font: 700 242.795px/339px 'Source Serif Pro',sans-serif;
+  color: #333f59;
+  letter-spacing: 0.025em;
+}
+
+body .comp-415 {
+  left: 793.165px;
+  top: 46.7466px;
+  width: 378.2507px;
+  height: 652.8605px;
+  background: #ffffff;
+}
+
+body .comp-416 {
+  left: 803.5016px;
+  top: 55.8333px;
+  width: 357.3938px;
+  height: 635.3667px;
+  background: #2f3f5b;
+}
+
+body .comp-417 {
+  left: 803.5016px;
+  top: 55.8333px;
+  width: 357.3938px;
+  height: 635.3667px;
+}
+
+body .comp-418 {
+  width: 433.5976px;
+  height: 770.84px;
+  transform: scale(0.8243,0.8243);
+}
+
+body .comp-419 {
+  left: 0px;
+  top: 0px;
+  width: 433.5976px;
+  height: 770.84px;
+}
+
+body .comp-420 {
+  left: 161.3736px;
+  top: 269.71px;
+  width: 48.7024px;
+  height: 20.2788px;
+}
+
+body .comp-421 {
+  left: 216.1296px;
+  top: 266.0996px;
+  width: 30.852px;
+  height: 22.3164px;
+}
+
+body .comp-422 {
+  left: 252.8636px;
+  top: 270.654px;
+  width: 19.3764px;
+  height: 18.6904px;
+}
+
+body .comp-423 {
+  left: 107.3688px;
+  top: 345.0232px;
+  width: 558.144px;
+  transform: scale(0.4) translate(0,31.5px);
+  font: italic 400 48px/57px 'Montserrat',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.055em;
+  text-align: center;
+}
+
+body .comp-424 {
+  background: #2b2b2b;
+}
+
+body .comp-425 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 768px;
+}
+
+body .comp-426 {
+  left: 0%;
+  top: -103.9577%;
+  width: 100%;
+  height: 316.0963%;
+}
+
+body .comp-427 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 434.3349px;
+  opacity: 0.24;
+}
+
+body .comp-428 {
+  left: 0%;
+  top: -45.2963%;
+  width: 100%;
+  height: 222.1183%;
+}
+
+body .comp-429 {
+  left: 1081.1466px;
+  top: 432.5497px;
+  width: 796.2933px;
+  height: 3px;
+  transform: rotate(180deg);
+  background: #ffffff;
+}
+
+body .comp-430 {
+  left: 196.0165px;
+  top: 335.4503px;
+  width: 973.9671px;
+  transform: scale(1) translate(0,-2.5943px);
+  font: 400 80.9933px/89px 'Brown Sugar',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.058em;
+  text-align: center;
+}
+
+body .comp-431 {
+  background: #000000;
+}
+
+body .comp-432 {
+  left: 0px;
+  top: -0px;
+  width: 365.8068px;
+  height: 768px;
+  opacity: 0.18;
+}
+
+body .comp-433 {
+  left: -14.2449px;
+  top: 0px;
+  width: 534.2609px;
+  height: 768px;
+  --imagen-x: -6.976px;
+  --imagen-y: 0px;
+  --imagen-ancho: 261.619px;
+  --imagen-alto: 376.093px;
+}
+
+body .comp-434 {
+  left: 0;
+  top: 0;
+  width: 1366px;
+  height: 768px;
+  transform: rotate(180deg);
+  opacity: 0.08;
+}
+
+body .comp-435 {
+  left: 177.557px;
+  top: 54.6438px;
+  width: 526.9699px;
+  height: 658.7123px;
+}
+
+body .comp-436 {
+  left: 0px;
+  top: 0px;
+  width: 429.3236px;
+  height: 768px;
+  opacity: 0.1;
+}
+
+body .comp-437 {
+  left: -394.3979px;
+  top: -1437.3654px;
+  width: 1481.2927px;
+  height: 2631.0705px;
+  --imagen-x: -311.962px;
+  --imagen-y: -1136.932px;
+  --imagen-ancho: 1171.673px;
+  --imagen-alto: 2081.124px;
+}
+
+body .comp-438 {
+  left: 748.6904px;
+  top: 0px;
+  width: 614.4px;
+  height: 768px;
+}
+
+body .comp-439 {
+  left: 0px;
+  top: -907.2656px;
+  width: 1366px;
+  height: 2049px;
+  --imagen-x: 0px;
+  --imagen-y: -1244.795px;
+  --imagen-ancho: 1874.191px;
+  --imagen-alto: 2811.285px;
+}
+
+body .comp-440 {
+  left: 303.9884px;
+  top: 531.4072px;
+  width: 257.6136px;
+  height: 48.9649px;
+}
+
+body .comp-441 {
+  left: 383.6902px;
+  top: -383.1069px;
+  width: 767.1069px;
+  height: 1534.2138px;
+  transform: rotate(90.0334deg);
+  opacity: 0.39;
+}
+
+body .comp-442 {
+  left: -0.0865px;
+  top: 0px;
+  width: 1366.0865px;
+  height: 768px;
+  opacity: 0.33;
+}
+
+body .comp-443 {
+  left: -0px;
+  top: -142.7243px;
+  width: 1366.0865px;
+  height: 910.7243px;
+  --imagen-x: 0px;
+  --imagen-y: -106.202px;
+  --imagen-ancho: 1016.5px;
+  --imagen-alto: 677.666px;
+}
+
+body .comp-444 {
+  left: 40.6278px;
+  top: 168.8843px;
+  width: 531px;
+  transform: scale(1.174) translate(0,3.7333px);
+  font: 400 74.6664px/82px 'Blosta',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+body .comp-445 {
+  left: 298.4868px;
+  top: 400.8947px;
+  width: 268.6167px;
+  transform: scale(1) translate(0,-1.2px);
+  font: 300 23.9998px/31px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body .comp-446 {
+  left: 324.0678px;
+  top: 544.823px;
+  width: 217.4547px;
+  transform: scale(1) translate(0,-0.9333px);
+  font: 300 18.6666px/24px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body .comp-447 {
+  left: 167.2952px;
+  top: 243.0269px;
+  width: 531px;
+  transform: scale(1) translate(0,-27.8431px);
+  font: 400 119.997px/179px 'Brown Sugar',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  font-kerning: normal;
+  text-align: center;
+}
+
+body .comp-448 {
+  background: #c4c4c4;
+}
+
+body .comp-449 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 768px;
+  background: #5f5f5f;
+}
+
+body .comp-450 {
+  left: 299px;
+  top: -299px;
+  width: 768px;
+  height: 1366px;
+  transform: rotate(90deg);
+  opacity: 0.18;
+}
+
+body .comp-451 {
+  left: 0px;
+  top: -13.5316px;
+  width: 768px;
+  height: 1536px;
+  --imagen-x: -163.052px;
+  --imagen-y: 0.001px;
+  --imagen-ancho: 1600.61px;
+  --imagen-alto: 800.298px;
+}
+
+body .comp-452 {
+  left: 78.4601px;
+  top: 76.8px;
+  width: 307.2px;
+  height: 307.2px;
+  opacity: 0.24;
+}
+
+body .comp-453 {
+  left: 130.5225px;
+  top: 108.622px;
+  width: 510.2751px;
+  height: 525.2784px;
+  opacity: 0.79;
+  object-fit: cover;
+  object-position: left;
+}
+
+body .comp-454 {
+  left: 822.478px;
+  top: 154.977px;
+  width: 395.1295px;
+  transform: scale(1) translate(0,4.383px);
+  font: 400 87.6598px/96px 'Blosta',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-455 {
+  left: 797.8362px;
+  top: 344.6636px;
+  width: 444.413px;
+  transform: scale(1) translate(0,-1.4066px);
+  font: 400 28.1325px/36px 'Darker Grotesque',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+body .comp-456 {
+  font-weight: 500;
+}
+
+body .comp-457 {
+  background: #e3e0e0;
+}
+
+body .comp-458 {
+  left: 300.6954px;
+  top: -300.6954px;
+  width: 768px;
+  height: 1369.3908px;
+  transform: rotate(90deg);
+  opacity: 0.1;
+}
+
+body .comp-459 {
+  left: 0px;
+  top: 0px;
+  width: 768px;
+  height: 1369.3908px;
+  --imagen-x: -0.006px;
+  --imagen-y: 0.006px;
+  --imagen-ancho: 1284.22px;
+  --imagen-alto: 720.22px;
+}
+
+body .comp-460 {
+  left: 130.8334px;
+  top: 237.9578px;
+  width: 213.789px;
+  transform: scale(1) translate(0,-1.3333px);
+  font: 700 26.6664px/34px 'Darker Grotesque',sans-serif;
+  color: #2c2c2c;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body .comp-461 {
+  left: 445.086px;
+  top: 237.9578px;
+  width: 320.3906px;
+  transform: scale(1) translate(0,-3.4px);
+  font: 400 22.6666px/33px 'Inter',sans-serif;
+  color: #000000;
+  letter-spacing: -0.02em;
+}
+
+body .comp-462 {
+  font-style: italic;
+}
+
+body .comp-463 {
+  left: 130.8334px;
+  top: 421.0312px;
+  width: 225.9322px;
+  transform: scale(1) translate(0,-1.3333px);
+  font: 700 26.6664px/34px 'Darker Grotesque',sans-serif;
+  color: #2c2c2c;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body .comp-464 {
+  left: 445.086px;
+  top: 421.0312px;
+  width: 320.3906px;
+  transform: scale(1) translate(0,-3.4px);
+  font: 400 22.6666px/33px 'Inter',sans-serif;
+  color: #000000;
+  letter-spacing: -0.02em;
+}
+
+body .comp-465 {
+  left: 130.8334px;
+  top: 604.6px;
+  width: 266.4094px;
+  transform: scale(1) translate(0,-1.3333px);
+  font: 700 26.6664px/34px 'Darker Grotesque',sans-serif;
+  color: #2c2c2c;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body .comp-466 {
+  left: 445.086px;
+  top: 604.6px;
+  width: 360.1101px;
+  transform: scale(1) translate(0,-3.4px);
+  font: 400 22.6666px/33px 'Inter',sans-serif;
+  color: #000000;
+  letter-spacing: -0.02em;
+}
+
+body .comp-467 {
+  left: 130.8334px;
+  top: 101.4261px;
+  width: 586.1269px;
+  transform: scale(1) translate(0,-16.3967px);
+  font: 400 70.6657px/105px 'Brown Sugar',sans-serif;
+  color: #000000;
+  letter-spacing: -0.02em;
+}
+
+body .comp-468 {
+  left: 298.4224px;
+  top: -300.6004px;
+  width: 768px;
+  height: 1367.1553px;
+  transform: rotate(90deg);
+  opacity: 0.14;
+}
+
+body .comp-469 {
+  left: -147.2232px;
+  top: 0px;
+  width: 951.0646px;
+  height: 1367.1553px;
+  --imagen-x: -0.004px;
+  --imagen-y: -40.413px;
+  --imagen-ancho: 375.316px;
+  --imagen-alto: 261.081px;
+}
+
+body .comp-470 {
+  left: 1284.85px;
+  top: -2.0455px;
+  width: 218.8966px;
+  height: 770.0455px;
+  opacity: 0.47;
+}
+
+body .comp-471 {
+  left: -111.1259px;
+  top: -9.9418px;
+  width: 394.9646px;
+  height: 789.9291px;
+  --imagen-x: -30.514px;
+  --imagen-y: -2.73px;
+  --imagen-ancho: 108.448px;
+  --imagen-alto: 216.896px;
+}
+
+body .comp-472 {
+  left: 705.9668px;
+  top: 269.2942px;
+  width: 487.8832px;
+  transform: scale(1) translate(0,-2.2954px);
+  font: 400 71.6602px/78px 'Brown Sugar',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-473 {
+  left: 145.6077px;
+  top: 168.9814px;
+  width: 468.1416px;
+  transform: scale(1) translate(0,-1.4px);
+  font: 700 27.9997px/36px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body .comp-474 {
+  left: 140.1907px;
+  top: 240.7772px;
+  width: 471.5585px;
+  transform: scale(1) translate(0,-3.9px);
+  font: 400 26.6665px/39px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-475 {
+  font-size: 25.3332px;
+  font-weight: 700;
+  line-height: 37px;
+}
+
+body .comp-476 {
+  left: 148.9613px;
+  top: 454.5072px;
+  width: 479.6407px;
+  transform: scale(1) translate(0,-1.4px);
+  font: 700 27.9997px/36px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body .comp-477 {
+  left: 182.322px;
+  top: 516.1072px;
+  width: 341.3193px;
+  transform: scale(1) translate(0,-3.9px);
+  font: 400 26.6665px/39px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-478 {
+  left: 724.2524px;
+  top: 454.5072px;
+  width: 412.4362px;
+  transform: scale(1) translate(0,-1.4px);
+  font: 700 27.9997px/36px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body .comp-479 {
+  left: 728.9621px;
+  top: 516.1072px;
+  width: 403.0169px;
+  transform: scale(1) translate(0,-3.8px);
+  font: 400 25.3332px/37px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-480 {
+  left: 113.0204px;
+  top: 178.052px;
+  width: 12.0786px;
+  height: 15.0588px;
+}
+
+body .comp-481 {
+  left: 704.6848px;
+  top: 303.6423px;
+  width: 484.96px;
+  height: 1px;
+  transform: rotate(0deg);
+  background: #ffffff;
+}
+
+body .comp-482 {
+  left: 626.2844px;
+  top: 178.052px;
+  width: 12.0786px;
+  height: 15.0588px;
+}
+
+body .comp-483 {
+  left: 640.602px;
+  top: 465.7992px;
+  width: 12.0786px;
+  height: 12.0786px;
+}
+
+body .comp-484 {
+  left: 125.099px;
+  top: 465.0679px;
+  width: 12.0786px;
+  height: 12.0786px;
+}
+
+body .comp-485 {
+  left: 728.9621px;
+  top: 465.0679px;
+  width: 12.0786px;
+  height: 12.0786px;
+}
+
+body .comp-486 {
+  left: 1119.9004px;
+  top: 465.7992px;
+  width: 12.0786px;
+  height: 12.0786px;
+}
+
+body .comp-487 {
+  left: 298.682px;
+  top: -299.318px;
+  width: 768.6361px;
+  height: 1366px;
+  transform: rotate(-90deg);
+  opacity: 0.63;
+}
+
+body .comp-488 {
+  left: -0px;
+  top: -0px;
+  width: 768.6361px;
+  height: 1366px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 1047.78px;
+  --imagen-alto: 589.571px;
+}
+
+body .comp-489 {
+  left: 0px;
+  top: 0px;
+  width: 1366px;
+  height: 910.6667px;
+  opacity: 0.42;
+}
+
+body .comp-490 {
+  left: -0px;
+  top: 0px;
+  width: 1366px;
+  height: 910.6667px;
+  --imagen-x: 0px;
+  --imagen-y: 0px;
+  --imagen-ancho: 1047.78px;
+  --imagen-alto: 698.526px;
+}
+
+body .comp-491 {
+  left: 717.4962px;
+  top: 233.3393px;
+  width: 487.8832px;
+  transform: scale(1) translate(0,-2.2954px);
+  font: 400 71.6602px/78px 'Brown Sugar',sans-serif;
+  color: #f5f2f2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+body .comp-492 {
+  left: 716.2141px;
+  top: 267.6873px;
+  width: 484.96px;
+  height: 1px;
+  transform: rotate(0deg);
+  background: #ffffff;
+}
+
+body .comp-493 {
+  left: 196.4012px;
+  top: 123.5726px;
+  width: 316.8975px;
+  transform: scale(1.0992) translate(0,-3.4px);
+  font: 700 22.6666px/33px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-494 {
+  left: 196.4012px;
+  top: 256.4234px;
+  width: 316.8975px;
+  transform: scale(1.0992) translate(0,-3.4px);
+  font: 700 22.6666px/33px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-495 {
+  left: 196.4012px;
+  top: 388.7723px;
+  width: 316.8975px;
+  transform: scale(1.0992) translate(0,-3.4px);
+  font: 700 22.6666px/33px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-496 {
+  left: 196.4012px;
+  top: 173.2584px;
+  width: 316.8975px;
+  transform: scale(1.0992) translate(0,-3.4px);
+  font: 400 22.6666px/33px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-497 {
+  left: 196.4012px;
+  top: 561.1139px;
+  width: 316.8975px;
+  transform: scale(1.0992) translate(0,-3.4px);
+  font: 700 22.6666px/33px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-498 {
+  left: 196.4012px;
+  top: 306.1092px;
+  width: 316.8975px;
+  transform: scale(1.0992) translate(0,-3.4px);
+  font: 400 22.6666px/33px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-499 {
+  left: 196.4012px;
+  top: 442.1758px;
+  width: 348.3475px;
+  transform: scale(1) translate(0,-0.8721px);
+  font: 400 24.9161px/31px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+body .comp-500 {
+  left: 196.4012px;
+  top: 610.7998px;
+  width: 348.3475px;
+  transform: scale(1) translate(0,-0.8721px);
+  font: 400 24.9161px/31px 'Darker Grotesque',sans-serif;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+/* Muestras completas del PDF, sin capas de Canva. */
+.muestra-maquetacion { position: absolute; display: block; height: auto; }
+.muestra-puerta-grande-portada { left: 302px; top: 256px; width: 765px; }
+.muestra-puerta-grande-origen { left: 306px; top: 0px; width: 755px; }
+.muestra-puerta-grande-bos-taurozos { left: 306px; top: 498px; width: 755px; }
+.muestra-ecocredit-02-03 { left: 158px; top: 198px; width: 1051px; }
+.muestra-ecocredit-04-05 { left: 158px; top: 687px; width: 1051px; }
+.muestra-ecocredit-08-09 { left: 158px; top: 71px; width: 1051px; }
+.muestra-ecocredit-10-11 { left: 164px; top: 558px; width: 1044px; }
+
+@media (max-width: 700px) {
+  .muestra-puerta-grande-portada { left: 91px; top: 186px; width: 193px; }
+  .muestra-puerta-grande-origen { left: 84px; top: 0px; width: 207px; }
+  .muestra-puerta-grande-bos-taurozos { left: 84px; top: 137px; width: 207px; }
+  .muestra-ecocredit-02-03 { left: 55px; top: 153px; width: 265px; }
+  .muestra-ecocredit-04-05 { left: 55px; top: 277px; width: 265px; }
+  .muestra-ecocredit-08-09 { left: 43px; top: 20px; width: 288px; }
+  .muestra-ecocredit-10-11 { left: 45px; top: 153px; width: 287px; }
+}
+li {
+  list-style: none !important;
+  text-decoration: none !important;
+}
